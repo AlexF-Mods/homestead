@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "homestead",
+	"version": "${version}",
+	"name": "Homestead",
+	"description": "Immersive furniture for Minecraft: chairs you can sit on, Rimax chairs, hammocks, connectable tables, modular sofas, chests of drawers, curtains and a carpentry table.",
+	"authors": [
+		"AlexF6"
+	],
+	"contact": {
+		"homepage": "https://github.com/AlexF6/homestead",
+		"sources": "https://github.com/AlexF6/homestead",
+		"issues": "https://github.com/AlexF6/homestead/issues"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/homestead/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.alexf6.homestead.Homestead"
+		],
+		"client": [
+			"io.github.alexf6.homestead.client.HomesteadClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": ">=0.165.2+26.3"
+	},
+	"breaks": {
+		"puebloyparamo": "<2.0.0"
+	}
+}

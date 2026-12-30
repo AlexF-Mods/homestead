@@ -1,0 +1,78 @@
+{
+	"textures": {
+		"curtain": "homestead:block/curtain",
+		"particle": "homestead:block/curtain"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				14
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#curtain"
+				},
+				"east": {
+					"texture": "#curtain"
+				},
+				"south": {
+					"texture": "#curtain"
+				},
+				"west": {
+					"texture": "#curtain"
+				},
+				"up": {
+					"texture": "#curtain"
+				},
+				"down": {
+					"texture": "#curtain"
+				}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [
+				30,
+				225,
+				0
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"ground": {
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			],
+			"translation": [
+				0,
+				3,
+				0
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0,
+				180,
+				0
+			],
+			"scale": [
+				0.6,
+				0.6,
+				0.6
+			]
+		}
+	}
+}

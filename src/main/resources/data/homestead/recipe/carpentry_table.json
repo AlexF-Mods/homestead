@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"II",
+		"PP",
+		"PP"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"id": "homestead:carpentry_table",
+		"count": 1
+	}
+}

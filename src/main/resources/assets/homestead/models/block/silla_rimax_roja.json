@@ -1,0 +1,7 @@
+{
+  "parent": "homestead:block/silla_rimax_base",
+  "textures": {
+    "tex": "homestead:block/silla_rimax_roja",
+    "particle": "homestead:block/silla_rimax_roja"
+  }
+}

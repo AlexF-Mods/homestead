@@ -1,0 +1,40 @@
+{
+	"textures": {
+		"table": "homestead:block/table",
+		"particle": "homestead:block/table"
+	},
+	"elements": [
+		{
+			"from": [
+				12,
+				0,
+				12
+			],
+			"to": [
+				15,
+				13,
+				15
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		}
+	]
+}

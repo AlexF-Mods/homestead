@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "homestead:block/silla_rimax_roja"
+    },
+    "facing=east": {
+      "model": "homestead:block/silla_rimax_roja",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "homestead:block/silla_rimax_roja",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "homestead:block/silla_rimax_roja",
+      "y": 270
+    }
+  }
+}

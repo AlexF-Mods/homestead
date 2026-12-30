@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "homestead:hamaca",
+            "state": {
+              "part": "foot"
+            }
+          },
+          "name": "homestead:hamaca"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "homestead:blocks/hamaca"
+}

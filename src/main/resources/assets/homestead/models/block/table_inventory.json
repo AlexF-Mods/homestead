@@ -1,0 +1,206 @@
+{
+	"textures": {
+		"table": "homestead:block/table",
+		"particle": "homestead:block/table"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				13,
+				0
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		},
+		{
+			"from": [
+				1,
+				0,
+				1
+			],
+			"to": [
+				4,
+				13,
+				4
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		},
+		{
+			"from": [
+				12,
+				0,
+				1
+			],
+			"to": [
+				15,
+				13,
+				4
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		},
+		{
+			"from": [
+				1,
+				0,
+				12
+			],
+			"to": [
+				4,
+				13,
+				15
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		},
+		{
+			"from": [
+				12,
+				0,
+				12
+			],
+			"to": [
+				15,
+				13,
+				15
+			],
+			"faces": {
+				"north": {
+					"texture": "#table"
+				},
+				"east": {
+					"texture": "#table"
+				},
+				"south": {
+					"texture": "#table"
+				},
+				"west": {
+					"texture": "#table"
+				},
+				"up": {
+					"texture": "#table"
+				},
+				"down": {
+					"texture": "#table"
+				}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [
+				30,
+				225,
+				0
+			],
+			"scale": [
+				0.7,
+				0.7,
+				0.7
+			]
+		},
+		"ground": {
+			"scale": [
+				0.4,
+				0.4,
+				0.4
+			],
+			"translation": [
+				0,
+				3,
+				0
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0,
+				180,
+				0
+			],
+			"scale": [
+				0.6,
+				0.6,
+				0.6
+			]
+		}
+	}
+}
