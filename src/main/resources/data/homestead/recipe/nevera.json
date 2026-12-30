@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"III",
+		"ICI",
+		"INI"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"C": "minecraft:chest",
+		"N": "minecraft:snow_block"
+	},
+	"result": {
+		"id": "homestead:nevera",
+		"count": 1
+	}
+}

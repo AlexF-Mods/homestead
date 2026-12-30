@@ -1,8 +1,27 @@
 # Homestead
 
-Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: sillas funcionales, mesas conectables, sofás, cajones, cortinas y mesa de carpintería.
+Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: 83 muebles entre sillas, mesas conectables, sofás modulares, cómodas, cortinas, mecedora, armario, nevera, televisor, lámpara, hamaca y mesa de carpintería.
 
-> **Estado: en desarrollo.** Todas las piezas anunciadas ya existen (silla, mesa, sofá, cómoda, cortinas y mesa de carpintería), pero solo están probadas con pruebas unitarias, no en el juego.
+## Maderas y colores
+
+- **Silla, mesa y cómoda**: el original y una por cada madera (abeto, abedul, jungla, acacia, roble oscuro, roble pálido, cerezo, mangle, álamo, bambú, carmesí y distorsionada). Los tablones deciden cuál sale; el roble y los tablones de otros mods dan el original.
+- **Sofá y cortina**: uno por cada color de lana. También se tiñen ya hechos: cualquier sofá o cortina más un tinte. El sofá vinotinto se hace con remolacha y la cortina índigo con lapislázuli.
+- Las mesas de distinta madera y los sofás de distinto color se unen entre sí.
+- Los ids son `<mueble>_<madera o color>`, como `chair_spruce` o `sofa_red`. Los de siempre no cambiaron.
+
+Todo sale de `python3 tools/build_variants.py`; la lista está en `core/FurnitureVariants`.
+
+## Muebles sueltos
+
+| Mueble | Id | Receta | Qué hace |
+|---|---|---|---|
+| Mecedora | `mecedora` | 4 tablones, caña de azúcar y 2 palos | Sienta como la silla |
+| Armario | `armario` | 2 cómodas, una sobre otra | Dos bloques de alto, 54 casillas |
+| Nevera | `nevera` | 7 lingotes de hierro, cofre y bloque de nieve | Dos bloques de alto, 27 casillas |
+| Televisor viejo | `televisor` | 4 tablones, 2 pepitas de hierro, panel de cristal y redstone | Se prende y se apaga; prendido da luz 8 |
+| Lámpara de mesa | `lampara` | Lana, antorcha y ladrillo | Se prende y se apaga; prendida da luz 14 |
+
+El armario y la nevera se abren desde cualquiera de sus mitades y sueltan su contenido al romperlos. Las texturas y modelos salen de `python3 tools/build_furniture.py`.
 
 ## Estructura
 
@@ -10,8 +29,8 @@ Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: sillas func
 |---|---|
 | `core/` | Lógica pura sin `net.minecraft`, con pruebas JUnit: `SeatValidator`, `SofaShapeCalculator`, `TableConnectionCalculator` |
 | raíz | `Homestead` (entrypoint) y los registros `ModEntities`, `ModBlocks`, `ModBlockEntities` y `ModMenus` |
-| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería |
-| `block/entity/` | `DrawerBlockEntity`: inventario de 27 casillas de la cómoda |
+| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería; `RockingChairBlock`: mecedora; `TallCabinetBlock`: armario y nevera; `SwitchableBlock`: lámpara y televisor |
+| `block/entity/` | `DrawerBlockEntity`: inventario de la cómoda, el armario y la nevera |
 | `menu/` | `CarpentryMenu`: menú de la mesa de carpintería |
 | `entity/` | `SeatEntity`: asiento invisible, no persistente |
 | `client/` | Código exclusivo de cliente: renderer vacío del asiento y `CarpentryScreen` |
@@ -51,7 +70,7 @@ Las Rimax y la hamaca estaban en `puebloyparamo` 1.x. Los mundos guardados con e
 
 ## Sofá
 
-- Receta: 4 lanas (cualquier color) y 2 tablones.
+- Receta: 4 lanas del mismo color y 2 tablones.
 - Se orienta como la silla: el que se sienta mira hacia donde mirabas al colocarlo. Cada pieza sienta a un jugador.
 - Se une a los sofás vecinos que miran igual a izquierda y derecha (izquierda y derecha, vistas desde el asiento):
 
@@ -75,7 +94,7 @@ Las Rimax y la hamaca estaban en `puebloyparamo` 1.x. Los mundos guardados con e
 
 ## Cortina
 
-- Receta: 3 palos y 6 lana (cualquier color) dan 3 cortinas.
+- Receta: 3 palos y 6 lanas del mismo color dan 3 cortinas.
 - El paño queda pegado al lado opuesto a quien la coloca. Con la mano vacía se abre (el paño se recoge en dos haces a los lados) o se cierra.
 - Abre o cierra también las cortinas apiladas encima y debajo que miran igual, hasta 16 en cada dirección.
 - No tiene colisión: se atraviesa.
@@ -93,6 +112,10 @@ Las Rimax y la hamaca estaban en `puebloyparamo` 1.x. Los mundos guardados con e
 | Cómoda | tablones | 6 |
 | Sofá | lana | 5 |
 | Cortina | lana | 2 |
+| Mecedora | tablones | 5 |
+| Armario | tablones | 12 |
+
+- La silla, la mesa, la cómoda, el sofá y la cortina salen en la madera o el color de lo que se ponga en la entrada.
 
 - El servidor comprueba cada clic de la lista contra lo que hay en la entrada: un índice inventado por un cliente se rechaza.
 - El catálogo está en código, no en recetas de datapack, así que de momento no se puede cambiar con un datapack. Los muebles también se pueden hacer a mano con sus recetas normales.

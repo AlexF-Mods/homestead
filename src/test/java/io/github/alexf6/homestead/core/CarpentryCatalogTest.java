@@ -26,7 +26,8 @@ class CarpentryCatalogTest {
     void availabilityFollowsCost() {
         assertEquals(List.of(0), availableIndices(Material.PLANKS, 3));
         assertEquals(List.of(0, 1), availableIndices(Material.PLANKS, 4));
-        assertEquals(List.of(0, 1, 2), availableIndices(Material.PLANKS, 64));
+        assertEquals(List.of(0, 1, 5), availableIndices(Material.PLANKS, 5));
+        assertEquals(List.of(0, 1, 2, 5, 6), availableIndices(Material.PLANKS, 64));
         assertEquals(List.of(4), availableIndices(Material.WOOL, 2));
         assertEquals(List.of(3, 4), availableIndices(Material.WOOL, 5));
     }
@@ -72,7 +73,7 @@ class CarpentryCatalogTest {
     @Test
     @DisplayName("A non-positive cost is rejected")
     void rejectsNonPositiveCost() {
-        assertThrows(IllegalArgumentException.class, () -> new Entry("x", Material.PLANKS, 0));
-        assertThrows(IllegalArgumentException.class, () -> new Entry("x", Material.WOOL, -1));
+        assertThrows(IllegalArgumentException.class, () -> new Entry("x", Material.PLANKS, 0, true));
+        assertThrows(IllegalArgumentException.class, () -> new Entry("x", Material.WOOL, -1, true));
     }
 }

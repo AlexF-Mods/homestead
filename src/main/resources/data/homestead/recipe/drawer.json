@@ -7,11 +7,16 @@
 		"PPP"
 	],
 	"key": {
-		"P": "#minecraft:planks",
+		"P": {
+			"fabric:type": "fabric:difference",
+			"base": "#minecraft:planks",
+			"subtracted": "#homestead:variant_planks"
+		},
 		"C": "minecraft:chest"
 	},
 	"result": {
 		"id": "homestead:drawer",
 		"count": 1
-	}
+	},
+	"group": "homestead:drawer"
 }

@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"group": "homestead:dye_curtain",
+	"ingredients": [
+		"#homestead:curtains",
+		"minecraft:magenta_dye"
+	],
+	"result": {
+		"id": "homestead:curtain_magenta",
+		"count": 1
+	}
+}

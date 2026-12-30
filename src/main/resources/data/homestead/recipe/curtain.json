@@ -1,17 +1,13 @@
 {
-	"type": "minecraft:crafting_shaped",
+	"type": "minecraft:crafting_shapeless",
 	"category": "misc",
-	"pattern": [
-		"SSS",
-		"WWW",
-		"WWW"
+	"group": "homestead:dye_curtain",
+	"ingredients": [
+		"#homestead:curtains",
+		"minecraft:lapis_lazuli"
 	],
-	"key": {
-		"S": "minecraft:stick",
-		"W": "#minecraft:wool"
-	},
 	"result": {
 		"id": "homestead:curtain",
-		"count": 3
+		"count": 1
 	}
 }

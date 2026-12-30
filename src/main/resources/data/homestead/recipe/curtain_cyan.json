@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"WWW",
+		"WWW"
+	],
+	"key": {
+		"S": "minecraft:stick",
+		"W": "minecraft:cyan_wool"
+	},
+	"result": {
+		"id": "homestead:curtain_cyan",
+		"count": 3
+	},
+	"group": "homestead:curtain"
+}

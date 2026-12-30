@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/chair",
+	"textures": {
+		"chair": "homestead:block/chair_poplar",
+		"particle": "homestead:block/chair_poplar"
+	}
+}

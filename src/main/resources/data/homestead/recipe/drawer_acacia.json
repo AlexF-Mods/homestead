@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PPP",
+		"PCP",
+		"PPP"
+	],
+	"key": {
+		"P": "minecraft:acacia_planks",
+		"C": "minecraft:chest"
+	},
+	"result": {
+		"id": "homestead:drawer_acacia",
+		"count": 1
+	},
+	"group": "homestead:drawer"
+}

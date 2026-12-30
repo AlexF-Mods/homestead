@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/curtain_closed",
+	"textures": {
+		"curtain": "homestead:block/curtain_lime",
+		"particle": "homestead:block/curtain_lime"
+	}
+}

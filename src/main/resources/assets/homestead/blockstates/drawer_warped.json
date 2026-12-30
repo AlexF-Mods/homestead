@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/drawer_warped"
+		},
+		"facing=east": {
+			"model": "homestead:block/drawer_warped",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/drawer_warped",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/drawer_warped",
+			"y": 270
+		}
+	}
+}

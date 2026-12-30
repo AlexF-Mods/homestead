@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"group": "homestead:dye_sofa",
+	"ingredients": [
+		"#homestead:sofas",
+		"minecraft:cyan_dye"
+	],
+	"result": {
+		"id": "homestead:sofa_cyan",
+		"count": 1
+	}
+}

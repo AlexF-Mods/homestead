@@ -1,0 +1,22 @@
+{
+	"replace": false,
+	"values": [
+		"homestead:curtain",
+		"homestead:curtain_white",
+		"homestead:curtain_orange",
+		"homestead:curtain_magenta",
+		"homestead:curtain_light_blue",
+		"homestead:curtain_yellow",
+		"homestead:curtain_lime",
+		"homestead:curtain_pink",
+		"homestead:curtain_gray",
+		"homestead:curtain_light_gray",
+		"homestead:curtain_cyan",
+		"homestead:curtain_purple",
+		"homestead:curtain_blue",
+		"homestead:curtain_brown",
+		"homestead:curtain_green",
+		"homestead:curtain_red",
+		"homestead:curtain_black"
+	]
+}

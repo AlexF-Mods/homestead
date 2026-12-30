@@ -69,7 +69,7 @@ public class CurtainBlock extends Block {
             for (int i = 0; i < MAX_COLUMN; i++) {
                 next = next.relative(vertical);
                 BlockState neighbor = level.getBlockState(next);
-                if (!neighbor.is(this) || neighbor.getValue(FACING) != state.getValue(FACING)) {
+                if (!(neighbor.getBlock() instanceof CurtainBlock) || neighbor.getValue(FACING) != state.getValue(FACING)) {
                     break;
                 }
                 level.setBlock(next, neighbor.setValue(OPEN, open), Block.UPDATE_ALL);

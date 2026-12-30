@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"W",
+		"T",
+		"B"
+	],
+	"key": {
+		"W": "#minecraft:wool",
+		"T": "minecraft:torch",
+		"B": "minecraft:brick"
+	},
+	"result": {
+		"id": "homestead:lampara",
+		"count": 1
+	}
+}

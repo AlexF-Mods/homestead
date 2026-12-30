@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "homestead:blocks/armario",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "homestead:armario",
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "homestead:armario",
+						"state": {
+							"half": "lower"
+						}
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/table_top",
+	"textures": {
+		"table": "homestead:block/table_pale_oak",
+		"particle": "homestead:block/table_pale_oak"
+	}
+}

@@ -1,6 +1,7 @@
 package io.github.alexf6.homestead.block.entity;
 
 import io.github.alexf6.homestead.ModBlockEntities;
+import io.github.alexf6.homestead.block.TallCabinetBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.network.chat.Component;
@@ -21,18 +22,22 @@ import net.minecraft.world.level.storage.ValueOutput;
  */
 public class DrawerBlockEntity extends BaseContainerBlockEntity {
 
-    public static final int ROWS = 3;
-    public static final int SLOTS = ROWS * 9;
+    private static final int DRAWER_ROWS = 3;
+    private static final int COLUMNS = 9;
 
-    private NonNullList<ItemStack> items = NonNullList.withSize(SLOTS, ItemStack.EMPTY);
+    private final int rows;
+    private NonNullList<ItemStack> items;
 
     public DrawerBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlockEntities.DRAWER, pos, state);
+        this.rows = state.getBlock() instanceof TallCabinetBlock cabinet ? cabinet.rows() : DRAWER_ROWS;
+        this.items = NonNullList.withSize(rows * COLUMNS, ItemStack.EMPTY);
     }
 
     @Override
     protected Component getDefaultName() {
-        return Component.translatable("container.homestead.drawer");
+        return getBlockState().getBlock() instanceof TallCabinetBlock cabinet
+                ? cabinet.getName() : Component.translatable("container.homestead.drawer");
     }
 
     @Override
@@ -47,18 +52,18 @@ public class DrawerBlockEntity extends BaseContainerBlockEntity {
 
     @Override
     public int getContainerSize() {
-        return SLOTS;
+        return rows * COLUMNS;
     }
 
     @Override
     protected AbstractContainerMenu createMenu(int containerId, Inventory inventory) {
-        return ChestMenu.threeRows(containerId, inventory, this);
+        return rows > DRAWER_ROWS ? ChestMenu.sixRows(containerId, inventory, this) : ChestMenu.threeRows(containerId, inventory, this);
     }
 
     @Override
     protected void loadAdditional(ValueInput input) {
         super.loadAdditional(input);
-        items = NonNullList.withSize(SLOTS, ItemStack.EMPTY);
+        items = NonNullList.withSize(rows * COLUMNS, ItemStack.EMPTY);
         ContainerHelper.loadAllItems(input, items);
     }
 

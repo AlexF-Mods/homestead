@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/table_leg_se",
+	"textures": {
+		"table": "homestead:block/table_crimson",
+		"particle": "homestead:block/table_crimson"
+	}
+}

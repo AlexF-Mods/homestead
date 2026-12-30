@@ -14,6 +14,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
@@ -52,7 +53,7 @@ public class TableBlock extends Block {
         BlockState state = defaultBlockState();
         for (Direction direction : Direction.Plane.HORIZONTAL) {
             state = state.setValue(property(direction),
-                    context.getLevel().getBlockState(pos.relative(direction)).is(this));
+                    isTable(context.getLevel().getBlockState(pos.relative(direction))));
         }
         return state;
     }
@@ -62,7 +63,7 @@ public class TableBlock extends Block {
                                      BlockPos pos, Direction direction, BlockPos neighborPos,
                                      BlockState neighborState, RandomSource random) {
         if (direction.getAxis().isHorizontal()) {
-            return state.setValue(property(direction), neighborState.is(this));
+            return state.setValue(property(direction), isTable(neighborState));
         }
         return state;
     }
@@ -87,6 +88,11 @@ public class TableBlock extends Block {
         return (north ? 1 : 0) | (east ? 2 : 0) | (south ? 4 : 0) | (west ? 8 : 0);
     }
 
+    /** Las mesas de distinta madera también se conectan entre sí. */
+    private static boolean isTable(BlockState state) {
+        return state.getBlock() instanceof TableBlock;
+    }
+
     private static VoxelShape[] buildShapes() {
         VoxelShape[] shapes = new VoxelShape[16];
         for (int bits = 0; bits < shapes.length; bits++) {
@@ -98,5 +104,11 @@ public class TableBlock extends Block {
                     TableShape.boxes(TableConnectionCalculator.calculateCardinal(north, south, east, west)), 0);
         }
         return shapes;
+    }
+
+    /** Los aldeanos y animales lo rodean: sin esto, un bloque que no es un cubo completo cuenta como paso libre. */
+    @Override
+    protected boolean isPathfindable(BlockState state, PathComputationType type) {
+        return false;
     }
 }

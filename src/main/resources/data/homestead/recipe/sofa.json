@@ -1,15 +1,11 @@
 {
-	"type": "minecraft:crafting_shaped",
+	"type": "minecraft:crafting_shapeless",
 	"category": "misc",
-	"pattern": [
-		"W  ",
-		"WWW",
-		"P P"
+	"group": "homestead:dye_sofa",
+	"ingredients": [
+		"#homestead:sofas",
+		"minecraft:beetroot"
 	],
-	"key": {
-		"W": "#minecraft:wool",
-		"P": "#minecraft:planks"
-	},
 	"result": {
 		"id": "homestead:sofa",
 		"count": 1

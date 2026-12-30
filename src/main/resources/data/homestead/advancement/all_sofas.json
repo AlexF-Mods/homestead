@@ -1,0 +1,227 @@
+{
+  "parent": "homestead:sit",
+  "display": {
+    "icon": {
+      "id": "homestead:sofa_orange"
+    },
+    "title": {
+      "translate": "advancements.homestead.all_sofas.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.all_sofas.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "sofa_black": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_black"
+          }
+        ]
+      }
+    },
+    "sofa_blue": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_blue"
+          }
+        ]
+      }
+    },
+    "sofa_brown": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_brown"
+          }
+        ]
+      }
+    },
+    "sofa_cyan": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_cyan"
+          }
+        ]
+      }
+    },
+    "sofa_gray": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_gray"
+          }
+        ]
+      }
+    },
+    "sofa_green": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_green"
+          }
+        ]
+      }
+    },
+    "sofa_light_blue": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_light_blue"
+          }
+        ]
+      }
+    },
+    "sofa_light_gray": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_light_gray"
+          }
+        ]
+      }
+    },
+    "sofa_lime": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_lime"
+          }
+        ]
+      }
+    },
+    "sofa_magenta": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_magenta"
+          }
+        ]
+      }
+    },
+    "sofa_orange": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_orange"
+          }
+        ]
+      }
+    },
+    "sofa_pink": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_pink"
+          }
+        ]
+      }
+    },
+    "sofa_purple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_purple"
+          }
+        ]
+      }
+    },
+    "sofa_red": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_red"
+          }
+        ]
+      }
+    },
+    "sofa_white": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_white"
+          }
+        ]
+      }
+    },
+    "sofa_yellow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:sofa_yellow"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sofa_black"
+    ],
+    [
+      "sofa_blue"
+    ],
+    [
+      "sofa_brown"
+    ],
+    [
+      "sofa_cyan"
+    ],
+    [
+      "sofa_gray"
+    ],
+    [
+      "sofa_green"
+    ],
+    [
+      "sofa_light_blue"
+    ],
+    [
+      "sofa_light_gray"
+    ],
+    [
+      "sofa_lime"
+    ],
+    [
+      "sofa_magenta"
+    ],
+    [
+      "sofa_orange"
+    ],
+    [
+      "sofa_pink"
+    ],
+    [
+      "sofa_purple"
+    ],
+    [
+      "sofa_red"
+    ],
+    [
+      "sofa_white"
+    ],
+    [
+      "sofa_yellow"
+    ]
+  ]
+}

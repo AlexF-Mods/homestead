@@ -1,0 +1,188 @@
+{
+  "parent": "homestead:carpentry",
+  "display": {
+    "icon": {
+      "id": "homestead:table_cherry"
+    },
+    "title": {
+      "translate": "advancements.homestead.all_woods.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.all_woods.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "chair": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair"
+          }
+        ]
+      }
+    },
+    "chair_acacia": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_acacia"
+          }
+        ]
+      }
+    },
+    "chair_bamboo": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_bamboo"
+          }
+        ]
+      }
+    },
+    "chair_birch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_birch"
+          }
+        ]
+      }
+    },
+    "chair_cherry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_cherry"
+          }
+        ]
+      }
+    },
+    "chair_crimson": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_crimson"
+          }
+        ]
+      }
+    },
+    "chair_dark_oak": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_dark_oak"
+          }
+        ]
+      }
+    },
+    "chair_jungle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_jungle"
+          }
+        ]
+      }
+    },
+    "chair_mangrove": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_mangrove"
+          }
+        ]
+      }
+    },
+    "chair_pale_oak": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_pale_oak"
+          }
+        ]
+      }
+    },
+    "chair_poplar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_poplar"
+          }
+        ]
+      }
+    },
+    "chair_spruce": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_spruce"
+          }
+        ]
+      }
+    },
+    "chair_warped": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "homestead:chair_warped"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "chair"
+    ],
+    [
+      "chair_acacia"
+    ],
+    [
+      "chair_bamboo"
+    ],
+    [
+      "chair_birch"
+    ],
+    [
+      "chair_cherry"
+    ],
+    [
+      "chair_crimson"
+    ],
+    [
+      "chair_dark_oak"
+    ],
+    [
+      "chair_jungle"
+    ],
+    [
+      "chair_mangrove"
+    ],
+    [
+      "chair_pale_oak"
+    ],
+    [
+      "chair_poplar"
+    ],
+    [
+      "chair_spruce"
+    ],
+    [
+      "chair_warped"
+    ]
+  ]
+}

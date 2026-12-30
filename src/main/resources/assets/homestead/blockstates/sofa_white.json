@@ -1,0 +1,124 @@
+{
+	"variants": {
+		"facing=north,shape=single": {
+			"model": "homestead:block/sofa_white_single"
+		},
+		"facing=north,shape=straight": {
+			"model": "homestead:block/sofa_white_straight"
+		},
+		"facing=north,shape=end_left": {
+			"model": "homestead:block/sofa_white_end_left"
+		},
+		"facing=north,shape=end_right": {
+			"model": "homestead:block/sofa_white_end_right"
+		},
+		"facing=north,shape=inner_left": {
+			"model": "homestead:block/sofa_white_inner_left"
+		},
+		"facing=north,shape=inner_right": {
+			"model": "homestead:block/sofa_white_inner_right"
+		},
+		"facing=north,shape=outer_left": {
+			"model": "homestead:block/sofa_white_outer_left"
+		},
+		"facing=north,shape=outer_right": {
+			"model": "homestead:block/sofa_white_outer_right"
+		},
+		"facing=east,shape=single": {
+			"model": "homestead:block/sofa_white_single",
+			"y": 90
+		},
+		"facing=east,shape=straight": {
+			"model": "homestead:block/sofa_white_straight",
+			"y": 90
+		},
+		"facing=east,shape=end_left": {
+			"model": "homestead:block/sofa_white_end_left",
+			"y": 90
+		},
+		"facing=east,shape=end_right": {
+			"model": "homestead:block/sofa_white_end_right",
+			"y": 90
+		},
+		"facing=east,shape=inner_left": {
+			"model": "homestead:block/sofa_white_inner_left",
+			"y": 90
+		},
+		"facing=east,shape=inner_right": {
+			"model": "homestead:block/sofa_white_inner_right",
+			"y": 90
+		},
+		"facing=east,shape=outer_left": {
+			"model": "homestead:block/sofa_white_outer_left",
+			"y": 90
+		},
+		"facing=east,shape=outer_right": {
+			"model": "homestead:block/sofa_white_outer_right",
+			"y": 90
+		},
+		"facing=south,shape=single": {
+			"model": "homestead:block/sofa_white_single",
+			"y": 180
+		},
+		"facing=south,shape=straight": {
+			"model": "homestead:block/sofa_white_straight",
+			"y": 180
+		},
+		"facing=south,shape=end_left": {
+			"model": "homestead:block/sofa_white_end_left",
+			"y": 180
+		},
+		"facing=south,shape=end_right": {
+			"model": "homestead:block/sofa_white_end_right",
+			"y": 180
+		},
+		"facing=south,shape=inner_left": {
+			"model": "homestead:block/sofa_white_inner_left",
+			"y": 180
+		},
+		"facing=south,shape=inner_right": {
+			"model": "homestead:block/sofa_white_inner_right",
+			"y": 180
+		},
+		"facing=south,shape=outer_left": {
+			"model": "homestead:block/sofa_white_outer_left",
+			"y": 180
+		},
+		"facing=south,shape=outer_right": {
+			"model": "homestead:block/sofa_white_outer_right",
+			"y": 180
+		},
+		"facing=west,shape=single": {
+			"model": "homestead:block/sofa_white_single",
+			"y": 270
+		},
+		"facing=west,shape=straight": {
+			"model": "homestead:block/sofa_white_straight",
+			"y": 270
+		},
+		"facing=west,shape=end_left": {
+			"model": "homestead:block/sofa_white_end_left",
+			"y": 270
+		},
+		"facing=west,shape=end_right": {
+			"model": "homestead:block/sofa_white_end_right",
+			"y": 270
+		},
+		"facing=west,shape=inner_left": {
+			"model": "homestead:block/sofa_white_inner_left",
+			"y": 270
+		},
+		"facing=west,shape=inner_right": {
+			"model": "homestead:block/sofa_white_inner_right",
+			"y": 270
+		},
+		"facing=west,shape=outer_left": {
+			"model": "homestead:block/sofa_white_outer_left",
+			"y": 270
+		},
+		"facing=west,shape=outer_right": {
+			"model": "homestead:block/sofa_white_outer_right",
+			"y": 270
+		}
+	}
+}

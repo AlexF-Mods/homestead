@@ -6,11 +6,16 @@
 		"S S"
 	],
 	"key": {
-		"P": "#minecraft:planks",
+		"P": {
+			"fabric:type": "fabric:difference",
+			"base": "#minecraft:planks",
+			"subtracted": "#homestead:variant_planks"
+		},
 		"S": "minecraft:stick"
 	},
 	"result": {
 		"id": "homestead:table",
 		"count": 1
-	}
+	},
+	"group": "homestead:table"
 }

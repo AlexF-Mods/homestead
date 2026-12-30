@@ -1,0 +1,36 @@
+{
+  "parent": "homestead:sit",
+  "display": {
+    "icon": {
+      "id": "homestead:silla_rimax_blanca"
+    },
+    "title": {
+      "translate": "advancements.homestead.rimax_chair.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.rimax_chair.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "homestead:silla_rimax_blanca",
+              "homestead:silla_rimax_roja",
+              "homestead:silla_rimax_azul"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

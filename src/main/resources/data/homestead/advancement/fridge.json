@@ -1,0 +1,31 @@
+{
+  "parent": "homestead:carpentry",
+  "display": {
+    "icon": {
+      "id": "homestead:nevera"
+    },
+    "title": {
+      "translate": "advancements.homestead.fridge.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.fridge.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "homestead:nevera"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

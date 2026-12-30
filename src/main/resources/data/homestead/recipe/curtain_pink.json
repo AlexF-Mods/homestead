@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"WWW",
+		"WWW"
+	],
+	"key": {
+		"S": "minecraft:stick",
+		"W": "minecraft:pink_wool"
+	},
+	"result": {
+		"id": "homestead:curtain_pink",
+		"count": 3
+	},
+	"group": "homestead:curtain"
+}

@@ -6,17 +6,29 @@ import io.github.alexf6.homestead.block.CurtainBlock;
 import io.github.alexf6.homestead.block.DrawerBlock;
 import io.github.alexf6.homestead.block.HammockBlock;
 import io.github.alexf6.homestead.block.RimaxChairBlock;
+import io.github.alexf6.homestead.block.RockingChairBlock;
 import io.github.alexf6.homestead.block.SofaBlock;
+import io.github.alexf6.homestead.block.SwitchableBlock;
 import io.github.alexf6.homestead.block.TableBlock;
+import io.github.alexf6.homestead.block.TallCabinetBlock;
+import io.github.alexf6.homestead.core.FurnitureBoxes;
+import io.github.alexf6.homestead.core.FurnitureVariants;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.Function;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -61,24 +73,69 @@ public final class ModBlocks {
                     .pushReaction(PushReaction.POPPED)));
     public static final Item HAMACA_ITEM = registerBlockItem("hamaca", HAMACA);
 
+    public static final Block MECEDORA = registerBlock("mecedora", new RockingChairBlock(
+            properties("mecedora").mapColor(MapColor.WOOD).strength(2.0F, 3.0F).sound(SoundType.WOOD).noOcclusion()));
+    public static final Item MECEDORA_ITEM = registerBlockItem("mecedora", MECEDORA);
+    public static final Block ARMARIO = registerBlock("armario", new TallCabinetBlock(
+            properties("armario").mapColor(MapColor.WOOD).strength(2.0F, 3.0F).sound(SoundType.WOOD).noOcclusion()
+                    .pushReaction(PushReaction.IMMOVEABLE), 6, FurnitureBoxes.WARDROBE_LOWER, FurnitureBoxes.WARDROBE_UPPER));
+    public static final Item ARMARIO_ITEM = registerBlockItem("armario", ARMARIO);
+    public static final Block NEVERA = registerBlock("nevera", new TallCabinetBlock(
+            properties("nevera").mapColor(MapColor.WARPED_WART_BLOCK).strength(2.5F, 4.0F).sound(SoundType.METAL).noOcclusion()
+                    .pushReaction(PushReaction.IMMOVEABLE), 3, FurnitureBoxes.FRIDGE_LOWER, FurnitureBoxes.FRIDGE_UPPER));
+    public static final Item NEVERA_ITEM = registerBlockItem("nevera", NEVERA);
+    public static final Block TELEVISOR = registerBlock("televisor", new SwitchableBlock(
+            properties("televisor").mapColor(MapColor.WOOD).strength(1.5F, 3.0F).sound(SoundType.WOOD).noOcclusion()
+                    .lightLevel(state -> state.getValue(SwitchableBlock.LIT) ? 8 : 0), FurnitureBoxes.TELEVISION));
+    public static final Item TELEVISOR_ITEM = registerBlockItem("televisor", TELEVISOR);
+    public static final Block LAMPARA = registerBlock("lampara", new SwitchableBlock(
+            properties("lampara").mapColor(MapColor.SAND).strength(0.8F).sound(SoundType.DECORATED_POT).noOcclusion()
+                    .lightLevel(state -> state.getValue(SwitchableBlock.LIT) ? 14 : 0), FurnitureBoxes.LAMP));
+    public static final Item LAMPARA_ITEM = registerBlockItem("lampara", LAMPARA);
+
+    private static final List<Item> VARIANT_ITEMS = new ArrayList<>();
+
+    /** Un mueble por madera y por color; el original de cada uno conserva su id de siempre. */
+    public static final List<Block> CHAIR_VARIANTS = variants("chair", FurnitureVariants.WOODS, "_planks", CHAIR, ChairBlock::new);
+    public static final List<Block> TABLE_VARIANTS = variants("table", FurnitureVariants.WOODS, "_planks", TABLE, TableBlock::new);
+    public static final List<Block> DRAWER_VARIANTS = variants("drawer", FurnitureVariants.WOODS, "_planks", DRAWER, DrawerBlock::new);
+    public static final List<Block> SOFA_VARIANTS = variants("sofa", FurnitureVariants.COLORS, "_wool", SOFA, SofaBlock::new);
+    public static final List<Block> CURTAIN_VARIANTS = variants("curtain", FurnitureVariants.COLORS, "_wool", CURTAIN, CurtainBlock::new);
+
+    private static final ResourceKey<CreativeModeTab> TAB = ResourceKey.create(
+            Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath(Homestead.MOD_ID, Homestead.MOD_ID));
+
     private ModBlocks() {
     }
 
     /** Fuerza la carga de la clase, y con ella los registros, desde {@code onInitialize}. */
     public static void init() {
+        List<Item> originals = List.of(CHAIR_ITEM, TABLE_ITEM, DRAWER_ITEM, SOFA_ITEM, CURTAIN_ITEM, CARPENTRY_TABLE_ITEM,
+                SILLA_RIMAX_BLANCA_ITEM, SILLA_RIMAX_ROJA_ITEM, SILLA_RIMAX_AZUL_ITEM, HAMACA_ITEM,
+                MECEDORA_ITEM, ARMARIO_ITEM, NEVERA_ITEM, TELEVISOR_ITEM, LAMPARA_ITEM);
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB, FabricCreativeModeTab.builder()
+                .icon(() -> new ItemStack(SOFA_ITEM))
+                .title(Component.translatable("itemGroup.homestead.homestead"))
+                .displayItems((params, output) -> {
+                    originals.forEach(output::accept);
+                    VARIANT_ITEMS.forEach(output::accept);
+                })
+                .build());
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
-                .register(tab -> {
-                    tab.accept(CHAIR_ITEM);
-                    tab.accept(TABLE_ITEM);
-                    tab.accept(SOFA_ITEM);
-                    tab.accept(DRAWER_ITEM);
-                    tab.accept(CURTAIN_ITEM);
-                    tab.accept(CARPENTRY_TABLE_ITEM);
-                    tab.accept(SILLA_RIMAX_BLANCA_ITEM);
-                    tab.accept(SILLA_RIMAX_ROJA_ITEM);
-                    tab.accept(SILLA_RIMAX_AZUL_ITEM);
-                    tab.accept(HAMACA_ITEM);
-                });
+                .register(tab -> originals.forEach(tab::accept));
+    }
+
+    /** Copia las propiedades del original y toma el color de mapa del material de vanilla. */
+    private static List<Block> variants(String furniture, List<String> options, String material, Block original,
+                                        Function<BlockBehaviour.Properties, Block> factory) {
+        return options.stream().map(option -> {
+            String id = furniture + "_" + option;
+            Block source = BuiltInRegistries.BLOCK.getValue(Identifier.withDefaultNamespace(option + material));
+            Block block = registerBlock(id, factory.apply(BlockBehaviour.Properties.ofFullCopy(original)
+                    .setId(blockKey(id)).mapColor(source.defaultMapColor())));
+            VARIANT_ITEMS.add(registerBlockItem(id, block));
+            return block;
+        }).toList();
     }
 
     private static BlockBehaviour.Properties properties(String id) {

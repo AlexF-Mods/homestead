@@ -1,0 +1,351 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/lampara_on",
+		"all": "homestead:block/lampara_on"
+	},
+	"elements": [
+		{
+			"from": [
+				5,
+				0,
+				5
+			],
+			"to": [
+				11,
+				1,
+				11
+			],
+			"faces": {
+				"north": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"east": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"south": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"west": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"up": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"down": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				6,
+				1,
+				6
+			],
+			"to": [
+				10,
+				5,
+				10
+			],
+			"faces": {
+				"north": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"east": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"south": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"west": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"up": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"down": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				7.25,
+				5,
+				7.25
+			],
+			"to": [
+				8.75,
+				8,
+				8.75
+			],
+			"faces": {
+				"north": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"east": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"south": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"west": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"up": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				},
+				"down": {
+					"texture": "#all",
+					"uv": [
+						2,
+						9,
+						8,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				3,
+				7,
+				3
+			],
+			"to": [
+				13,
+				12,
+				13
+			],
+			"faces": {
+				"north": {
+					"texture": "#all",
+					"uv": [
+						2,
+						3,
+						12,
+						9
+					]
+				},
+				"east": {
+					"texture": "#all",
+					"uv": [
+						2,
+						3,
+						12,
+						9
+					]
+				},
+				"south": {
+					"texture": "#all",
+					"uv": [
+						2,
+						3,
+						12,
+						9
+					]
+				},
+				"west": {
+					"texture": "#all",
+					"uv": [
+						2,
+						3,
+						12,
+						9
+					]
+				},
+				"up": {
+					"texture": "#all",
+					"uv": [
+						2,
+						1,
+						10,
+						8
+					]
+				},
+				"down": {
+					"texture": "#all",
+					"uv": [
+						2,
+						1,
+						10,
+						8
+					]
+				}
+			},
+			"light_emission": 15
+		},
+		{
+			"from": [
+				4.5,
+				12,
+				4.5
+			],
+			"to": [
+				11.5,
+				15,
+				11.5
+			],
+			"faces": {
+				"north": {
+					"texture": "#all",
+					"uv": [
+						2,
+						0,
+						9,
+						3
+					]
+				},
+				"east": {
+					"texture": "#all",
+					"uv": [
+						2,
+						0,
+						9,
+						3
+					]
+				},
+				"south": {
+					"texture": "#all",
+					"uv": [
+						2,
+						0,
+						9,
+						3
+					]
+				},
+				"west": {
+					"texture": "#all",
+					"uv": [
+						2,
+						0,
+						9,
+						3
+					]
+				},
+				"up": {
+					"texture": "#all",
+					"uv": [
+						2,
+						1,
+						10,
+						8
+					]
+				},
+				"down": {
+					"texture": "#all",
+					"uv": [
+						2,
+						1,
+						10,
+						8
+					]
+				}
+			},
+			"light_emission": 15
+		}
+	]
+}

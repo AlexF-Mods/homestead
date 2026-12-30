@@ -1,0 +1,31 @@
+{
+  "parent": "homestead:root",
+  "display": {
+    "icon": {
+      "id": "homestead:carpentry_table"
+    },
+    "title": {
+      "translate": "advancements.homestead.carpentry.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.carpentry.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "homestead:carpentry_table"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

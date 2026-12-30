@@ -1,0 +1,34 @@
+{
+	"variants": {
+		"facing=north,open=false": {
+			"model": "homestead:block/curtain_blue_closed"
+		},
+		"facing=north,open=true": {
+			"model": "homestead:block/curtain_blue_open"
+		},
+		"facing=east,open=false": {
+			"model": "homestead:block/curtain_blue_closed",
+			"y": 90
+		},
+		"facing=east,open=true": {
+			"model": "homestead:block/curtain_blue_open",
+			"y": 90
+		},
+		"facing=south,open=false": {
+			"model": "homestead:block/curtain_blue_closed",
+			"y": 180
+		},
+		"facing=south,open=true": {
+			"model": "homestead:block/curtain_blue_open",
+			"y": 180
+		},
+		"facing=west,open=false": {
+			"model": "homestead:block/curtain_blue_closed",
+			"y": 270
+		},
+		"facing=west,open=true": {
+			"model": "homestead:block/curtain_blue_open",
+			"y": 270
+		}
+	}
+}

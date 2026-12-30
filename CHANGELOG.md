@@ -5,7 +5,20 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 
 ## [Unreleased]
 
+### Added
+- Silla, mesa y cómoda en 12 maderas más, y sofá y cortina en los 16 colores. Los muebles guardados en los mundos no cambian.
+- Teñir sofás y cortinas ya hechos.
+- Mecedora, armario, nevera, televisor viejo y lámpara de mesa.
+- Pestaña propia en el inventario creativo.
+- Ocho logros.
+- La mesa de carpintería da el mueble en la madera o el color de su entrada, y ofrece mecedora y armario.
+
+### Changed
+- Las mesas de distinta madera y los sofás de distinto color se unen entre sí.
+- Los tablones y la lana dan ahora el mueble de su madera o color. El sofá vinotinto y la cortina índigo se hacen tiñendo con remolacha y lapislázuli.
+
 ### Fixed
+- Los aldeanos y animales ya no intentan atravesar los muebles: los rodean.
 - Las sillas y los sofás no sentaban a nadie en 26.3: el juego ya no deja montar un tipo de entidad marcado con `noSave()`.
 - Tablas de botín en el formato de 26.3.
 

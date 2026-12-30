@@ -1,0 +1,22 @@
+{
+	"replace": false,
+	"values": [
+		"homestead:sofa",
+		"homestead:sofa_white",
+		"homestead:sofa_orange",
+		"homestead:sofa_magenta",
+		"homestead:sofa_light_blue",
+		"homestead:sofa_yellow",
+		"homestead:sofa_lime",
+		"homestead:sofa_pink",
+		"homestead:sofa_gray",
+		"homestead:sofa_light_gray",
+		"homestead:sofa_cyan",
+		"homestead:sofa_purple",
+		"homestead:sofa_blue",
+		"homestead:sofa_brown",
+		"homestead:sofa_green",
+		"homestead:sofa_red",
+		"homestead:sofa_black"
+	]
+}

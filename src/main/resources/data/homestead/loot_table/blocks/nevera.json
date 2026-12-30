@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "homestead:blocks/nevera",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "homestead:nevera",
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "homestead:nevera",
+						"state": {
+							"half": "lower"
+						}
+					}
+				}
+			]
+		}
+	]
+}

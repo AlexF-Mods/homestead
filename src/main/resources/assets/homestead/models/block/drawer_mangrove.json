@@ -1,0 +1,8 @@
+{
+	"parent": "homestead:block/drawer",
+	"textures": {
+		"side": "homestead:block/drawer_mangrove",
+		"front": "homestead:block/drawer_mangrove_front",
+		"particle": "homestead:block/drawer_mangrove"
+	}
+}

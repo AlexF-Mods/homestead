@@ -22,8 +22,9 @@ public final class CarpentryCatalog {
      * @param id mod item id, without namespace
      * @param material the one material it is made from
      * @param cost units of {@code material} consumed per piece; always positive
+     * @param varies si sale en la madera o el color del material (ver {@link FurnitureVariants})
      */
-    public record Entry(String id, Material material, int cost) {
+    public record Entry(String id, Material material, int cost, boolean varies) {
         public Entry {
             if (cost <= 0) {
                 throw new IllegalArgumentException("cost must be positive: " + id);
@@ -33,11 +34,13 @@ public final class CarpentryCatalog {
 
     /** The order here is the order shown to the player, and the index used in menu button clicks. */
     public static final List<Entry> ENTRIES = List.of(
-            new Entry("chair", Material.PLANKS, 3),
-            new Entry("table", Material.PLANKS, 4),
-            new Entry("drawer", Material.PLANKS, 6),
-            new Entry("sofa", Material.WOOL, 5),
-            new Entry("curtain", Material.WOOL, 2));
+            new Entry("chair", Material.PLANKS, 3, true),
+            new Entry("table", Material.PLANKS, 4, true),
+            new Entry("drawer", Material.PLANKS, 6, true),
+            new Entry("sofa", Material.WOOL, 5, true),
+            new Entry("curtain", Material.WOOL, 2, true),
+            new Entry("mecedora", Material.PLANKS, 5, false),
+            new Entry("armario", Material.PLANKS, 12, false));
 
     private CarpentryCatalog() {
     }

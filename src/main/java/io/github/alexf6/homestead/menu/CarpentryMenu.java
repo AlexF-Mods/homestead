@@ -5,6 +5,7 @@ import io.github.alexf6.homestead.ModMenus;
 import io.github.alexf6.homestead.core.CarpentryCatalog;
 import io.github.alexf6.homestead.core.CarpentryCatalog.Entry;
 import io.github.alexf6.homestead.core.CarpentryCatalog.Material;
+import io.github.alexf6.homestead.core.FurnitureVariants;
 import io.github.alexf6.homestead.Homestead;
 import java.util.List;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -50,7 +51,9 @@ public class CarpentryMenu extends AbstractContainerMenu {
         }
     };
     private final Container result = new SimpleContainer(1);
-    private final List<ItemStack> stacks = CarpentryCatalog.ENTRIES.stream().map(CarpentryMenu::stackOf).toList();
+    /** Muebles que salen del material de {@link #stacksFor}; se rehacen solo cuando cambia. */
+    private List<ItemStack> stacks = List.of();
+    private Item stacksFor;
     private final Slot resultSlot;
 
     public CarpentryMenu(int containerId, Inventory inventory) {
@@ -99,8 +102,13 @@ public class CarpentryMenu extends AbstractContainerMenu {
         return selected.get();
     }
 
-    /** El mueble de esa entrada, ya resuelto; no se debe modificar. */
+    /** El mueble de esa entrada, en la madera o el color de lo que hay en la entrada; no se debe modificar. */
     public ItemStack stackFor(int index) {
+        Item material = input.getItem(0).getItem();
+        if (material != stacksFor) {
+            stacksFor = material;
+            stacks = CarpentryCatalog.ENTRIES.stream().map(entry -> stackOf(entry, material)).toList();
+        }
         return stacks.get(index);
     }
 
@@ -110,10 +118,12 @@ public class CarpentryMenu extends AbstractContainerMenu {
         return slot != resultSlot && super.canTakeItemForPickAll(stack, slot);
     }
 
-    /** El mueble de esa entrada, o vacío si no está registrado. */
-    public static ItemStack stackOf(Entry entry) {
-        Item item = BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath(Homestead.MOD_ID, entry.id()));
-        return item == null ? ItemStack.EMPTY : new ItemStack(item);
+    /** El mueble de esa entrada hecho con ese material. */
+    public static ItemStack stackOf(Entry entry, Item material) {
+        Identifier id = BuiltInRegistries.ITEM.getKey(material);
+        String variant = entry.varies() && id.getNamespace().equals(Identifier.DEFAULT_NAMESPACE)
+                ? FurnitureVariants.of(entry.id(), id.getPath()) : entry.id();
+        return new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.fromNamespaceAndPath(Homestead.MOD_ID, variant)));
     }
 
     private static Material materialOf(ItemStack stack) {
@@ -147,7 +157,7 @@ public class CarpentryMenu extends AbstractContainerMenu {
         ItemStack in = input.getItem(0);
         int index = selected.get();
         if (CarpentryCatalog.canCraft(index, materialOf(in), in.getCount())) {
-            result.setItem(0, stackOf(CarpentryCatalog.ENTRIES.get(index)));
+            result.setItem(0, stackOf(CarpentryCatalog.ENTRIES.get(index), in.getItem()));
         } else {
             selected.set(-1);
             result.setItem(0, ItemStack.EMPTY);

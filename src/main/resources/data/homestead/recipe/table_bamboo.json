@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PPP",
+		"S S"
+	],
+	"key": {
+		"P": "minecraft:bamboo_planks",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "homestead:table_bamboo",
+		"count": 1
+	},
+	"group": "homestead:table"
+}

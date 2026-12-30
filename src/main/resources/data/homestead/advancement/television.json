@@ -1,0 +1,31 @@
+{
+  "parent": "homestead:carpentry",
+  "display": {
+    "icon": {
+      "id": "homestead:televisor"
+    },
+    "title": {
+      "translate": "advancements.homestead.television.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.television.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "homestead:televisor"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

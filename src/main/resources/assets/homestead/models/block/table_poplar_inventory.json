@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/table_inventory",
+	"textures": {
+		"table": "homestead:block/table_poplar",
+		"particle": "homestead:block/table_poplar"
+	}
+}

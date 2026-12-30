@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "homestead:chair"
+    },
+    "title": {
+      "translate": "advancements.homestead.root.title"
+    },
+    "description": {
+      "translate": "advancements.homestead.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:block/spruce_planks",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

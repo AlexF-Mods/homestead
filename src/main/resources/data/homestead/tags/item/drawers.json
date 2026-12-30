@@ -1,0 +1,18 @@
+{
+	"replace": false,
+	"values": [
+		"homestead:drawer",
+		"homestead:drawer_spruce",
+		"homestead:drawer_birch",
+		"homestead:drawer_jungle",
+		"homestead:drawer_acacia",
+		"homestead:drawer_dark_oak",
+		"homestead:drawer_pale_oak",
+		"homestead:drawer_cherry",
+		"homestead:drawer_mangrove",
+		"homestead:drawer_poplar",
+		"homestead:drawer_bamboo",
+		"homestead:drawer_crimson",
+		"homestead:drawer_warped"
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PPP",
+		"S S"
+	],
+	"key": {
+		"P": "minecraft:warped_planks",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "homestead:table_warped",
+		"count": 1
+	},
+	"group": "homestead:table"
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"P  ",
+		"PPP",
+		"S S"
+	],
+	"key": {
+		"P": "minecraft:mangrove_planks",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "homestead:chair_mangrove",
+		"count": 1
+	},
+	"group": "homestead:chair"
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"W  ",
+		"WWW",
+		"P P"
+	],
+	"key": {
+		"W": "minecraft:yellow_wool",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"id": "homestead:sofa_yellow",
+		"count": 1
+	},
+	"group": "homestead:sofa"
+}

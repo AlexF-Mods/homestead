@@ -1,0 +1,7 @@
+{
+	"parent": "homestead:block/sofa_inner_left",
+	"textures": {
+		"sofa": "homestead:block/sofa_lime",
+		"particle": "homestead:block/sofa_lime"
+	}
+}

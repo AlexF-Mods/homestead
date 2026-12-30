@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"P  ",
+		"PCP",
+		"S S"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"C": "minecraft:sugar_cane",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "homestead:mecedora",
+		"count": 1
+	}
+}

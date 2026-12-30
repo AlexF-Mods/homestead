@@ -1,6 +1,8 @@
 package io.github.alexf6.homestead;
 
 import io.github.alexf6.homestead.block.entity.DrawerBlockEntity;
+import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -14,9 +16,15 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 public final class ModBlockEntities {
 
     public static final BlockEntityType<DrawerBlockEntity> DRAWER =
-            register("drawer", new BlockEntityType<>(DrawerBlockEntity::new, Set.<Block>of(ModBlocks.DRAWER)));
+            register("drawer", new BlockEntityType<>(DrawerBlockEntity::new, drawers()));
 
     private ModBlockEntities() {
+    }
+
+    private static Set<Block> drawers() {
+        Set<Block> drawers = new HashSet<>(ModBlocks.DRAWER_VARIANTS);
+        drawers.addAll(List.of(ModBlocks.DRAWER, ModBlocks.ARMARIO, ModBlocks.NEVERA));
+        return drawers;
     }
 
     /** Fuerza la carga de la clase, y con ella los registros, desde {@code onInitialize}. */

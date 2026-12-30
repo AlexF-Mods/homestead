@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PPP",
+		"S S"
+	],
+	"key": {
+		"P": "minecraft:dark_oak_planks",
+		"S": "minecraft:stick"
+	},
+	"result": {
+		"id": "homestead:table_dark_oak",
+		"count": 1
+	},
+	"group": "homestead:table"
+}
