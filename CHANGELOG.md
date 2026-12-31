@@ -18,6 +18,7 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 - Los tablones y la lana dan ahora el mueble de su madera o color. El sofá vinotinto y la cortina índigo se hacen tiñendo con remolacha y lapislázuli.
 
 ### Fixed
+- La lluvia y la nieve atravesaban los muebles en 26.3. Las cortinas las siguen dejando pasar.
 - Los aldeanos y animales ya no intentan atravesar los muebles: los rodean.
 - Las sillas y los sofás no sentaban a nadie en 26.3: el juego ya no deja montar un tipo de entidad marcado con `noSave()`.
 - Tablas de botín en el formato de 26.3.
