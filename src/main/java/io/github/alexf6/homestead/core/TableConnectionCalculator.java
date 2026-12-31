@@ -74,10 +74,19 @@ public final class TableConnectionCalculator {
     public static LegConfiguration calculateWithDiagonals(
             boolean north, boolean south, boolean east, boolean west,
             boolean northWest, boolean northEast, boolean southWest, boolean southEast) {
-        boolean nw = (!north && !west) || (north && west && !northWest);
-        boolean ne = (!north && !east) || (north && east && !northEast);
-        boolean sw = (!south && !west) || (south && west && !southWest);
-        boolean se = (!south && !east) || (south && east && !southEast);
+        boolean nw = (!north && !west) || innerCorner(north, west, northWest);
+        boolean ne = (!north && !east) || innerCorner(north, east, northEast);
+        boolean sw = (!south && !west) || innerCorner(south, west, southWest);
+        boolean se = (!south && !east) || innerCorner(south, east, southEast);
         return new LegConfiguration(nw, ne, sw, se);
+    }
+
+    /**
+     * Whether a corner is the inside of an L: tables on both sides, none on the diagonal between them.
+     * <p>
+     * Time complexity: O(1).
+     */
+    public static boolean innerCorner(boolean oneSide, boolean otherSide, boolean diagonal) {
+        return oneSide && otherSide && !diagonal;
     }
 }

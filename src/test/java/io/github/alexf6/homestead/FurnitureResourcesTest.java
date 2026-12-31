@@ -73,6 +73,8 @@ class FurnitureResourcesTest {
         String blockstate = read("assets/homestead/blockstates/table.json");
         for (String leg : new String[]{"nw", "ne", "sw", "se"}) {
             assertTrue(blockstate.contains("homestead:block/table_leg_" + leg), "Missing leg model: " + leg);
+            String inner = "inner_" + (leg.charAt(0) == 'n' ? "north" : "south") + (leg.charAt(1) == 'w' ? "_west" : "_east");
+            assertTrue(blockstate.contains("\"" + inner + "\""), "Missing inner corner: " + inner);
             assertTrue(read("assets/homestead/models/block/table_leg_" + leg + ".json").contains("homestead:block/table"));
         }
         assertTrue(blockstate.contains("homestead:block/table_top"));

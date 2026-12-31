@@ -59,4 +59,25 @@ class TableConnectionCalculatorTest {
         assertFalse(legs.southWest());
         assertTrue(legs.southEast());
     }
+
+    @Test
+    @DisplayName("Only the inside of an L is an inner corner")
+    void innerCornerNeedsBothSidesAndNoDiagonal() {
+        assertTrue(TableConnectionCalculator.innerCorner(true, true, false));
+        assertFalse(TableConnectionCalculator.innerCorner(true, true, true), "2x2: the middle stays clear");
+        assertFalse(TableConnectionCalculator.innerCorner(true, false, false));
+        assertFalse(TableConnectionCalculator.innerCorner(false, true, false));
+        assertFalse(TableConnectionCalculator.innerCorner(false, false, false));
+    }
+
+    @Test
+    @DisplayName("A cross has four inner legs, a T has two")
+    void crossAndTee() {
+        assertTrue(TableConnectionCalculator.calculateWithDiagonals(
+                true, true, true, true, false, false, false, false).hasAllLegs());
+        var tee = TableConnectionCalculator.calculateWithDiagonals(
+                false, true, true, true, false, false, false, false);
+        assertEquals(2, tee.totalLegs());
+        assertTrue(tee.southWest() && tee.southEast());
+    }
 }

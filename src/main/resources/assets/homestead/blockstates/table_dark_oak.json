@@ -7,8 +7,15 @@
 		},
 		{
 			"when": {
-				"north": "false",
-				"west": "false"
+				"OR": [
+					{
+						"north": "false",
+						"west": "false"
+					},
+					{
+						"inner_north_west": "true"
+					}
+				]
 			},
 			"apply": {
 				"model": "homestead:block/table_dark_oak_leg_nw"
@@ -16,8 +23,15 @@
 		},
 		{
 			"when": {
-				"north": "false",
-				"east": "false"
+				"OR": [
+					{
+						"north": "false",
+						"east": "false"
+					},
+					{
+						"inner_north_east": "true"
+					}
+				]
 			},
 			"apply": {
 				"model": "homestead:block/table_dark_oak_leg_ne"
@@ -25,8 +39,15 @@
 		},
 		{
 			"when": {
-				"south": "false",
-				"west": "false"
+				"OR": [
+					{
+						"south": "false",
+						"west": "false"
+					},
+					{
+						"inner_south_west": "true"
+					}
+				]
 			},
 			"apply": {
 				"model": "homestead:block/table_dark_oak_leg_sw"
@@ -34,8 +55,15 @@
 		},
 		{
 			"when": {
-				"south": "false",
-				"east": "false"
+				"OR": [
+					{
+						"south": "false",
+						"east": "false"
+					},
+					{
+						"inner_south_east": "true"
+					}
+				]
 			},
 			"apply": {
 				"model": "homestead:block/table_dark_oak_leg_se"

@@ -65,8 +65,9 @@ Las Rimax y la hamaca estaban en `puebloyparamo` 1.x. Los mundos guardados con e
 
 - Receta: 3 tablones (cualquier madera) y 2 palos.
 - Se conecta con otras mesas al norte, este, sur y oeste, y solo conserva las patas de las esquinas que quedan al descubierto: una tira de mesas tiene patas solo en los extremos.
-- Las conexiones se calculan en `core/TableConnectionCalculator` (cardinales) y las cajas en `core/TableShape`.
-- Las esquinas interiores (formas en L) todavía no tienen pata propia: `calculateWithDiagonals` existe pero el bloque aún no consulta las diagonales.
+- En una L, una T o una cruz también hay pata en cada esquina interior; un rectángulo no lleva patas en medio.
+- En las mesas colocadas antes de este cambio, la pata interior aparece al poner o quitar una mesa a su lado.
+- Las conexiones se calculan en `core/TableConnectionCalculator` y las cajas en `core/TableShape`.
 
 ## Sofá
 
