@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "homestead:armario",
+    "homestead:cama_colonial",
     "homestead:carpentry_table",
     "homestead:chair",
     "homestead:chair_acacia",

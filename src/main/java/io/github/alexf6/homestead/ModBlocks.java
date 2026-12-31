@@ -2,6 +2,7 @@ package io.github.alexf6.homestead;
 
 import io.github.alexf6.homestead.block.CarpentryTableBlock;
 import io.github.alexf6.homestead.block.ChairBlock;
+import io.github.alexf6.homestead.block.ColonialBedBlock;
 import io.github.alexf6.homestead.block.CurtainBlock;
 import io.github.alexf6.homestead.block.DrawerBlock;
 import io.github.alexf6.homestead.block.HammockBlock;
@@ -93,6 +94,12 @@ public final class ModBlocks {
                     .lightLevel(state -> state.getValue(SwitchableBlock.LIT) ? 14 : 0), FurnitureBoxes.LAMP));
     public static final Item LAMPARA_ITEM = registerBlockItem("lampara", LAMPARA);
 
+    /** Rebote y caída amortiguada, como las camas de vanilla. */
+    public static final Block CAMA_COLONIAL = registerBlock("cama_colonial", new ColonialBedBlock(
+            properties("cama_colonial").mapColor(MapColor.WOOD).strength(1.0F).sound(SoundType.WOOD).noOcclusion()
+                    .bounceRestitution(0.75F).fallDistanceReduction(0.5F).pushReaction(PushReaction.POPPED)));
+    public static final Item CAMA_COLONIAL_ITEM = registerBlockItem("cama_colonial", CAMA_COLONIAL);
+
     private static final List<Item> VARIANT_ITEMS = new ArrayList<>();
 
     /** Un mueble por madera y por color; el original de cada uno conserva su id de siempre. */
@@ -112,7 +119,7 @@ public final class ModBlocks {
     public static void init() {
         List<Item> originals = List.of(CHAIR_ITEM, TABLE_ITEM, DRAWER_ITEM, SOFA_ITEM, CURTAIN_ITEM, CARPENTRY_TABLE_ITEM,
                 SILLA_RIMAX_BLANCA_ITEM, SILLA_RIMAX_ROJA_ITEM, SILLA_RIMAX_AZUL_ITEM, HAMACA_ITEM,
-                MECEDORA_ITEM, ARMARIO_ITEM, NEVERA_ITEM, TELEVISOR_ITEM, LAMPARA_ITEM);
+                MECEDORA_ITEM, CAMA_COLONIAL_ITEM, ARMARIO_ITEM, NEVERA_ITEM, TELEVISOR_ITEM, LAMPARA_ITEM);
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB, FabricCreativeModeTab.builder()
                 .icon(() -> new ItemStack(SOFA_ITEM))
                 .title(Component.translatable("itemGroup.homestead.homestead"))

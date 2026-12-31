@@ -110,5 +110,6 @@
 	"advancements.homestead.all_woods.title": "Knows the Grain",
 	"advancements.homestead.all_woods.description": "Get the chair in all 13 woods",
 	"advancements.homestead.all_sofas.title": "Showroom",
-	"advancements.homestead.all_sofas.description": "Get the sofa in all 16 dye colors"
+	"advancements.homestead.all_sofas.description": "Get the sofa in all 16 dye colors",
+	"block.homestead.cama_colonial": "Colonial Bed"
 }

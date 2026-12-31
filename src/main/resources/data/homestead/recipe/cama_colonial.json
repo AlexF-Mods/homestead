@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"P  ",
+		"WWW",
+		"PPP"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"W": "#minecraft:wool"
+	},
+	"result": {
+		"id": "homestead:cama_colonial",
+		"count": 1
+	}
+}

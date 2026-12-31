@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "homestead:blocks/cama_colonial",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "homestead:cama_colonial",
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "homestead:cama_colonial",
+						"state": {
+							"part": "head"
+						}
+					}
+				}
+			]
+		}
+	]
+}

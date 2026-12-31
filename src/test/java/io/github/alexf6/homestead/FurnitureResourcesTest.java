@@ -89,6 +89,25 @@ class FurnitureResourcesTest {
     }
 
     @Test
+    @DisplayName("The colonial bed has both halves, drops once and counts as a bed")
+    void bedResourcesAreComplete() throws IOException {
+        JsonObject variants = JsonParser.parseString(read("assets/homestead/blockstates/cama_colonial.json"))
+                .getAsJsonObject().getAsJsonObject("variants");
+        for (String facing : new String[]{"north", "east", "south", "west"}) {
+            for (String part : new String[]{"head", "foot"}) {
+                assertEquals("homestead:block/cama_colonial_" + part, variants.getAsJsonObject(
+                        "facing=" + facing + ",part=" + part).get("model").getAsString());
+            }
+        }
+        assertTrue(read("data/homestead/loot_table/blocks/cama_colonial.json").contains("\"part\": \"head\""));
+        assertTrue(read("data/homestead/recipe/cama_colonial.json").contains("homestead:cama_colonial"));
+        assertTrue(read("data/minecraft/tags/block/mineable/axe.json").contains("homestead:cama_colonial"));
+        for (String registry : new String[]{"block", "item"}) {
+            assertTrue(read("data/minecraft/tags/" + registry + "/beds.json").contains("homestead:cama_colonial"));
+        }
+    }
+
+    @Test
     @DisplayName("Every sofa shape has a model whose boxes match SofaBoxes, and a variant per facing")
     void sofaResourcesMatchTheLogic() throws IOException {
         JsonObject blockstate = JsonParser.parseString(read("assets/homestead/blockstates/sofa.json"))

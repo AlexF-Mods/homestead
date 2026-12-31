@@ -8,6 +8,7 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 ### Added
 - Silla, mesa y cómoda en 12 maderas más, y sofá y cortina en los 16 colores. Los muebles guardados en los mundos no cambian.
 - Teñir sofás y cortinas ya hechos.
+- Cama colonial (`cama_colonial`): con cabecero tallado y manta tejida. Los aldeanos también duermen en ella.
 - Mecedora, armario, nevera, televisor viejo y lámpara de mesa.
 - Pestaña propia en el inventario creativo.
 - Ocho logros.

@@ -110,5 +110,6 @@
 	"advancements.homestead.all_woods.title": "Conoce la veta",
 	"advancements.homestead.all_woods.description": "Consigue la silla en las 13 maderas",
 	"advancements.homestead.all_sofas.title": "Sala de exhibición",
-	"advancements.homestead.all_sofas.description": "Consigue el sofá en los 16 colores de tinte"
+	"advancements.homestead.all_sofas.description": "Consigue el sofá en los 16 colores de tinte",
+	"block.homestead.cama_colonial": "Cama colonial"
 }

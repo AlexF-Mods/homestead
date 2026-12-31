@@ -1,6 +1,6 @@
 # Homestead
 
-Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: 83 muebles entre sillas, mesas conectables, sofás modulares, cómodas, cortinas, mecedora, armario, nevera, televisor, lámpara, hamaca y mesa de carpintería.
+Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: 84 muebles entre sillas, mesas conectables, sofás modulares, cómodas, cortinas, mecedora, cama colonial, armario, nevera, televisor, lámpara, hamaca y mesa de carpintería.
 
 ## Maderas y colores
 
@@ -16,10 +16,13 @@ Todo sale de `python3 tools/build_variants.py`; la lista está en `core/Furnitur
 | Mueble | Id | Receta | Qué hace |
 |---|---|---|---|
 | Mecedora | `mecedora` | 4 tablones, caña de azúcar y 2 palos | Sienta como la silla |
+| Cama colonial | `cama_colonial` | 4 tablones y 3 lanas de cualquier color | Se duerme en ella |
 | Armario | `armario` | 2 cómodas, una sobre otra | Dos bloques de alto, 54 casillas |
 | Nevera | `nevera` | 7 lingotes de hierro, cofre y bloque de nieve | Dos bloques de alto, 27 casillas |
 | Televisor viejo | `televisor` | 4 tablones, 2 pepitas de hierro, panel de cristal y redstone | Se prende y se apaga; prendido da luz 8 |
 | Lámpara de mesa | `lampara` | Lana, antorcha y ladrillo | Se prende y se apaga; prendida da luz 14 |
+
+La cama funciona como la de vanilla: guarda el punto de reaparición, los aldeanos la usan como casa y explota en el Nether y el End. No sale en la mesa de carpintería, que solo usa un material por mueble.
 
 El armario y la nevera se abren desde cualquiera de sus mitades y sueltan su contenido al romperlos. Las texturas y modelos salen de `python3 tools/build_furniture.py`.
 
@@ -28,8 +31,9 @@ El armario y la nevera se abren desde cualquiera de sus mitades y sueltan su con
 | Paquete | Contenido |
 |---|---|
 | `core/` | Lógica pura sin `net.minecraft`, con pruebas JUnit: `SeatValidator`, `SofaShapeCalculator`, `TableConnectionCalculator` |
-| raíz | `Homestead` (entrypoint) y los registros `ModEntities`, `ModBlocks`, `ModBlockEntities` y `ModMenus` |
-| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería; `RockingChairBlock`: mecedora; `TallCabinetBlock`: armario y nevera; `SwitchableBlock`: lámpara y televisor |
+| `mixin/` | `PoiTypesInvoker`: permite añadir camas a las que buscan los aldeanos |
+| raíz | `Homestead` (entrypoint), `VillagerBeds` (la cama como casa de aldeano) y los registros `ModEntities`, `ModBlocks`, `ModBlockEntities` y `ModMenus` |
+| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería; `RockingChairBlock`: mecedora; `ColonialBedBlock`: cama colonial; `TallCabinetBlock`: armario y nevera; `SwitchableBlock`: lámpara y televisor |
 | `block/entity/` | `DrawerBlockEntity`: inventario de la cómoda, el armario y la nevera |
 | `menu/` | `CarpentryMenu`: menú de la mesa de carpintería |
 | `entity/` | `SeatEntity`: asiento invisible, no persistente |

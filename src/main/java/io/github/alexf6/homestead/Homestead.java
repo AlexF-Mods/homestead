@@ -13,6 +13,7 @@ public class Homestead implements ModInitializer {
         HomesteadConfig.load();
         ModEntities.init();
         ModBlocks.init();
+        VillagerBeds.init();
         ModBlockEntities.init();
         ModMenus.init();
         LegacyIds.init();

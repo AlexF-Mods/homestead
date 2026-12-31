@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera mecedora, armario, nevera, televisor y lámpara: texturas, modelos y datos.
+"""Genera mecedora, cama colonial, armario, nevera, televisor y lámpara: texturas, modelos y datos.
 
 Uso, desde la carpeta del mod: python3 tools/build_furniture.py
 Las cajas de los modelos se escriben a mano aquí; las de colisión están en core/FurnitureBoxes. Es determinista.
@@ -67,10 +67,10 @@ def item(name, ref):
     dump(f'{ASSETS}items/{name}.json', {'model': {'type': 'minecraft:model', 'model': f'{ID}:block/{ref}'}})
 
 
-def loot(name, half=False):
+def loot(name, **state):
     entry = {'type': 'minecraft:item', 'name': f'{ID}:{name}'}
-    if half:
-        entry['condition'] = {'type': 'minecraft:match_block', 'blocks': f'{ID}:{name}', 'state': {'half': 'lower'}}
+    if state:
+        entry['condition'] = {'type': 'minecraft:match_block', 'blocks': f'{ID}:{name}', 'state': state}
     dump(f'{DATA}loot_table/blocks/{name}.json', {
         'type': 'minecraft:block', 'random_sequence': f'{ID}:blocks/{name}',
         'pools': [{'rolls': 1, 'condition': {'type': 'minecraft:survives_explosion'}, 'entries': [entry]}]})
@@ -113,6 +113,91 @@ def mecedora():
     item('mecedora', 'mecedora')
     loot('mecedora')
     shaped('mecedora', ['P  ', 'PCP', 'S S'], P='#minecraft:planks', C='minecraft:sugar_cane', S='minecraft:stick')
+
+
+def cama_colonial():
+    base = (112, 64, 34)
+    c = Canvas('cama_madera', base=base)
+    for y in range(0, 16, 4):
+        c.rect(0, y, 16, 1, shade(base, 1.28))
+        c.rect(0, y + 3, 16, 1, shade(base, .7))
+    c.save('cama_colonial')
+    # Tablero tallado: marco, dos cuarterones y una flor en el centro
+    c = Canvas('cama_tallada', base=base)
+    c.panel(0, 0, 16, 16, base)
+    c.panel(1, 2, 4, 12, shade(base, 1.08))
+    c.panel(11, 2, 4, 12, shade(base, 1.08))
+    dark, light, gold = shade(base, .58), shade(base, 1.5), (206, 158, 74)
+    c.rect(5, 2, 6, 12, shade(base, .86))
+    for x, y in ((7, 4), (8, 4), (5, 7), (5, 8), (10, 7), (10, 8), (7, 11), (8, 11)):
+        c.rect(x, y, 1, 1, light)
+    for x, y in ((6, 5), (9, 5), (6, 10), (9, 10)):
+        c.rect(x, y, 1, 1, dark)
+    c.rect(6, 6, 4, 4, light)
+    c.rect(7, 7, 2, 2, gold)
+    c.save('cama_colonial_tallada')
+    # Colcha de lino con puntadas en rombo
+    linen = (238, 230, 212)
+    c = Canvas('cama_colcha', base=linen)
+    for y in range(16):
+        for x in range(16):
+            if (x + y) % 8 == 0 or (x - y) % 8 == 0:
+                c.rect(x, y, 1, 1, shade(linen, .88))
+    c.save('cama_colonial_colcha')
+    # Manta tejida a rayas; la última fila es el fleco
+    c = Canvas('cama_manta')
+    stripes = [(176, 38, 40)] * 3 + [(238, 184, 52)] * 2 + [(30, 74, 130)] * 3 + [(240, 232, 214)] + [(44, 118, 74)] * 3 + [(238, 184, 52)] * 2 + [(176, 38, 40)] * 2
+    for y, color in enumerate(stripes):
+        for x in range(16):
+            c.rect(x, y, 1, 1, shade(color, 1 if (x + y) % 2 else .88))
+    c.save('cama_colonial_manta')
+
+    tex = {'particle': 'cama_colonial', 'wood': 'cama_colonial', 'carved': 'cama_colonial_tallada',
+           'linen': 'cama_colonial_colcha', 'blanket': 'cama_colonial_manta'}
+    post, bar, board = {'*': [0, 0, 3, 16], 'up': [0, 0, 3, 3], 'down': [0, 0, 3, 3]}, {'*': [0, 0, 16, 4]}, ('north', 'south')
+
+    def posts(z, top):
+        out = []
+        for x in (0, 13.5):
+            out += [box([x, 0, z], [x + 2.5, top, z + 2.5], 'wood', post),
+                    box([x + .5, top, z + .5], [x + 2, top + 1, z + 2], 'wood', {'*': [0, 3, 2, 4]}),
+                    box([x + .25, top + 1, z + .25], [x + 2.25, top + 3, z + 2.25], 'wood', {'*': [0, 0, 2, 2]})]
+        return out
+
+    def carved(z, top):
+        edge = {'*': [0, 0, 11, 1.5]}
+        return [box([2.5, 3, z], [13.5, top, z + 1.5], {'*': 'wood', 'north': 'carved', 'south': 'carved'},
+                    {**edge, **{f: [0, 0, 16, 16] for f in board}}),
+                box([4, top, z], [12, top + 1.5, z + 1.5], 'wood', {'*': [0, 0, 8, 1.5]}),
+                box([6, top + 1.5, z], [10, top + 2.5, z + 1.5], 'wood', {'*': [0, 0, 4, 1]})]
+
+    def bedding(z0, z1):
+        long = {'*': [0, 0, 14, 4], 'east': [z0, 0, z1, 4], 'west': [z0, 0, z1, 4], 'up': [1, z0, 15, z1], 'down': [1, z0, 15, z1]}
+        rail = {'*': [0, 0, 1, 4], 'east': [z0, 0, z1, 4], 'west': [z0, 0, z1, 4], 'up': [0, 0, 1, 14], 'down': [0, 0, 1, 14]}
+        return [box([1, 4, z0], [15, 8, z1], 'linen', long)] + [box([x, 3, z0], [x + 1, 7, z1], 'wood', rail) for x in (0, 15)]
+
+    head = posts(0, 17) + carved(.5, 16) + bedding(2.5, 16) + [
+        box([2, 8, 3], [7.5, 10, 7.5], 'linen', {'*': [0, 0, 5.5, 2], 'up': [1, 1, 6.5, 5.5]}),
+        box([8.5, 8, 3], [14, 10, 7.5], 'linen', {'*': [0, 0, 5.5, 2], 'up': [1, 1, 6.5, 5.5]})]
+    foot = posts(13.5, 11) + carved(14, 9) + bedding(0, 13.5) + [
+        box([-.25, 5, 3], [16.25, 8.5, 12], 'blanket',
+            {'*': [0, 0, 16, 3], 'up': [0, 0, 16, 16]}, ('north', 'south', 'up'))]
+    # Los lados de la manta siguen las rayas del paño: la textura va girada
+    for face in ('east', 'west'):
+        foot[-1]['faces'][face] = {'texture': '#blanket', 'uv': [12, 0, 16, 16], 'rotation': 90 if face == 'west' else 270}
+    model('cama_colonial_head', tex, head)
+    model('cama_colonial_foot', tex, foot)
+    move = lambda e: {**e, 'from': [*e['from'][:2], e['from'][2] + 16], 'to': [*e['to'][:2], e['to'][2] + 16]}
+    model('cama_colonial_inventory', tex, head + [move(e) for e in foot], display={
+        'gui': {'rotation': [30, 160, 0], 'translation': [-1.5, -.5, 0], 'scale': [.45, .45, .45]},
+        'ground': {'rotation': [0, 180, 0], 'translation': [0, 1, 2], 'scale': [.25, .25, .25]},
+        'fixed': {'rotation': [270, 180, 0], 'translation': [0, 4, -2], 'scale': [.5, .5, .5]},
+        'thirdperson_righthand': {'rotation': [30, 160, 0], 'translation': [0, 3, -2], 'scale': [.23, .23, .23]},
+        'firstperson_righthand': {'rotation': [30, 160, 0], 'translation': [0, 3, 0], 'scale': [.375, .375, .375]}})
+    states('cama_colonial', [(f',part={p}', f'cama_colonial_{p}') for p in ('foot', 'head')])
+    item('cama_colonial', 'cama_colonial_inventory')
+    loot('cama_colonial', part='head')
+    shaped('cama_colonial', ['P  ', 'WWW', 'PPP'], P='#minecraft:planks', W='#minecraft:wool')
 
 
 def armario():
@@ -158,7 +243,7 @@ def tall(name, tex, lower, upper):
         'firstperson_lefthand': {'rotation': [0, 225, 0], 'translation': [0, -1, 0], 'scale': [.3, .3, .3]}})
     states(name, [(f',half={h}', f'{name}_{h}') for h in ('lower', 'upper')])
     item(name, name + '_inventory')
-    loot(name, half=True)
+    loot(name, half='lower')
 
 
 def nevera():
@@ -276,22 +361,24 @@ def lampara():
     shaped('lampara', ['W', 'T', 'B'], W='#minecraft:wool', T='minecraft:torch', B='minecraft:brick')
 
 
-NAMES = {'mecedora': ('Mecedora', 'Rocking Chair'), 'armario': ('Armario', 'Wardrobe'), 'nevera': ('Nevera', 'Fridge'),
+NAMES = {'mecedora': ('Mecedora', 'Rocking Chair'), 'cama_colonial': ('Cama colonial', 'Colonial Bed'), 'armario': ('Armario', 'Wardrobe'), 'nevera': ('Nevera', 'Fridge'),
          'televisor': ('Televisor viejo', 'Old Television'), 'lampara': ('Lámpara de mesa', 'Table Lamp')}
 
 
 def build():
     from build_variants import WOODS
-    for make in (mecedora, armario, nevera, televisor, lampara):
+    for make in (mecedora, cama_colonial, armario, nevera, televisor, lampara):
         make()
     tag('item', 'drawers', [f'{ID}:drawer'] + [f'{ID}:drawer_{w}' for w in WOODS])
-    for tool, blocks in (('axe', ('mecedora', 'armario', 'televisor')), ('pickaxe', ('nevera', 'lampara'))):
+    for tool, blocks in (('axe', ('mecedora', 'cama_colonial', 'armario', 'televisor')), ('pickaxe', ('nevera', 'lampara'))):
         path = f'{RES}data/minecraft/tags/block/mineable/{tool}.json'
         try:
             values = load(path)['values']
         except FileNotFoundError:
             values = []
         dump(path, {'replace': False, 'values': values + [f'{ID}:{b}' for b in blocks if f'{ID}:{b}' not in values]})
+    for registry in ('block', 'item'):
+        tag(registry, 'beds', [f'{ID}:cama_colonial'], 'minecraft')
     for lang in ('en_us', 'es_co', 'es_es', 'es_ar', 'es_mx'):
         path = f'{ASSETS}lang/{lang}.json'
         texts = load(path)

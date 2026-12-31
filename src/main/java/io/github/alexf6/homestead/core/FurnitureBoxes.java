@@ -20,6 +20,14 @@ public final class FurnitureBoxes {
     public static final List<BlockBox> TELEVISION = List.of(new BlockBox(1, 0, 4, 15, 14, 15));
     public static final List<BlockBox> LAMP = List.of(new BlockBox(5, 0, 5, 11, 7, 11), new BlockBox(3, 7, 3, 13, 15, 13));
 
+    /** Colchón de la cama colonial: lo único sólido, y donde se acuesta quien duerme. */
+    public static final BlockBox BED_MATTRESS = new BlockBox(0, 3, 0, 16, 8, 16);
+    /** Contorno de las mitades de la cama con la cabecera al norte. */
+    public static final List<BlockBox> BED_HEAD = List.of(
+            BED_MATTRESS, new BlockBox(0, 0, 0, 16, 16, 2.5));
+    public static final List<BlockBox> BED_FOOT = List.of(
+            BED_MATTRESS, new BlockBox(0, 0, 13.5, 16, 11, 16));
+
     private FurnitureBoxes() {
     }
 }
