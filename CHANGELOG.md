@@ -20,6 +20,7 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 - Los tablones y la lana dan ahora el mueble de su madera o color. El sofá vinotinto y la cortina índigo se hacen tiñendo con remolacha y lapislázuli.
 
 ### Fixed
+- La mesa de carpintería tiene receta propia: antes usaba la de la mesa de herrería del juego.
 - En español de España, el logro del televisor dice «Enciende».
 - Las mesas en forma de L, T o cruz no tenían pata en la esquina interior.
 - La lluvia y la nieve atravesaban los muebles en 26.3. Las cortinas las siguen dejando pasar.

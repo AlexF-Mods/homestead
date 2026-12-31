@@ -127,7 +127,7 @@ Las Rimax y la hamaca estaban en `puebloyparamo` 1.x. Los mundos guardados con e
 
 ## Mesa de carpintería
 
-- Receta: 2 lingotes de hierro y 4 tablones.
+- Receta: 3 tablones arriba, un lingote de hierro en el centro y 4 palos a los lados y abajo.
 - Con la mano vacía abre un menú propio, parecido al de la mesa de corte: una casilla de entrada, una de resultado y la lista de muebles que se pueden hacer con lo que haya en la entrada. Un clic en la lista elige el mueble; al retirar el resultado se gasta el material. Con mayús se fabrica hasta agotar el material.
 - Tablones y lana son los dos materiales. Cada mueble sale de un solo material y su coste está en `core/CarpentryCatalog`:
 

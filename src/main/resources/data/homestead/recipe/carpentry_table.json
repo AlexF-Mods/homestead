@@ -2,13 +2,14 @@
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
 	"pattern": [
-		"II",
-		"PP",
-		"PP"
+		"PPP",
+		"SIS",
+		"S S"
 	],
 	"key": {
-		"I": "minecraft:iron_ingot",
-		"P": "#minecraft:planks"
+		"P": "#minecraft:planks",
+		"S": "minecraft:stick",
+		"I": "minecraft:iron_ingot"
 	},
 	"result": {
 		"id": "homestead:carpentry_table",
