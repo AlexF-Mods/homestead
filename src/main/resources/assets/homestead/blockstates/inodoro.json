@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/inodoro"
+		},
+		"facing=east": {
+			"model": "homestead:block/inodoro",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/inodoro",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/inodoro",
+			"y": 270
+		}
+	}
+}

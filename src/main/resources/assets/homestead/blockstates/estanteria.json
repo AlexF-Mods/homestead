@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/estanteria"
+		},
+		"facing=east": {
+			"model": "homestead:block/estanteria",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/estanteria",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/estanteria",
+			"y": 270
+		}
+	}
+}

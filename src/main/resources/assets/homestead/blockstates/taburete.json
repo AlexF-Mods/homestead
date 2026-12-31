@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/taburete"
+		},
+		"facing=east": {
+			"model": "homestead:block/taburete",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/taburete",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/taburete",
+			"y": 270
+		}
+	}
+}

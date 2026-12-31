@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/cuadro_abstracto"
+		},
+		"facing=east": {
+			"model": "homestead:block/cuadro_abstracto",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/cuadro_abstracto",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/cuadro_abstracto",
+			"y": 270
+		}
+	}
+}

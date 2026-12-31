@@ -1,0 +1,217 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/acero",
+		"acero": "homestead:block/acero",
+		"cromo": "homestead:block/cromo",
+		"horno_on": "homestead:block/horno_on",
+		"metal_negro": "homestead:block/metal_negro",
+		"placa_on": "homestead:block/placa_on"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				1
+			],
+			"to": [
+				16,
+				15.5,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#horno_on",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"east": {
+					"texture": "#acero",
+					"uv": [
+						0,
+						0.5,
+						15,
+						16.0
+					]
+				},
+				"south": {
+					"texture": "#acero",
+					"uv": [
+						0,
+						0.5,
+						16,
+						16.0
+					]
+				},
+				"west": {
+					"texture": "#acero",
+					"uv": [
+						1,
+						0.5,
+						16,
+						16.0
+					]
+				},
+				"up": {
+					"texture": "#acero",
+					"uv": [
+						0,
+						1,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#acero",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				15.5,
+				1
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						0,
+						15,
+						0.5
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						0,
+						16,
+						0.5
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						1,
+						0,
+						16,
+						0.5
+					]
+				},
+				"up": {
+					"texture": "#placa_on",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				2,
+				10,
+				0
+			],
+			"to": [
+				14,
+				11,
+				1
+			],
+			"faces": {
+				"north": {
+					"texture": "#cromo",
+					"uv": [
+						2,
+						5,
+						14,
+						6
+					]
+				},
+				"east": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						5,
+						16,
+						6
+					]
+				},
+				"south": {
+					"texture": "#cromo",
+					"uv": [
+						2,
+						5,
+						14,
+						6
+					]
+				},
+				"west": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						5,
+						1,
+						6
+					]
+				},
+				"up": {
+					"texture": "#cromo",
+					"uv": [
+						2,
+						0,
+						14,
+						1
+					]
+				},
+				"down": {
+					"texture": "#cromo",
+					"uv": [
+						2,
+						15,
+						14,
+						16
+					]
+				}
+			}
+		}
+	]
+}

@@ -117,6 +117,9 @@ public final class ModBlocks {
 
     /** Fuerza la carga de la clase, y con ella los registros, desde {@code onInitialize}. */
     public static void init() {
+        RoomBlocks.init();
+        List<Item> rooms = RoomBlocks.ALL.stream()
+                .map(block -> registerBlockItem(BuiltInRegistries.BLOCK.getKey(block).getPath(), block)).toList();
         List<Item> originals = List.of(CHAIR_ITEM, TABLE_ITEM, DRAWER_ITEM, SOFA_ITEM, CURTAIN_ITEM, CARPENTRY_TABLE_ITEM,
                 SILLA_RIMAX_BLANCA_ITEM, SILLA_RIMAX_ROJA_ITEM, SILLA_RIMAX_AZUL_ITEM, HAMACA_ITEM,
                 MECEDORA_ITEM, CAMA_COLONIAL_ITEM, ARMARIO_ITEM, NEVERA_ITEM, TELEVISOR_ITEM, LAMPARA_ITEM);
@@ -125,11 +128,15 @@ public final class ModBlocks {
                 .title(Component.translatable("itemGroup.homestead.homestead"))
                 .displayItems((params, output) -> {
                     originals.forEach(output::accept);
+                    rooms.forEach(output::accept);
                     VARIANT_ITEMS.forEach(output::accept);
                 })
                 .build());
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
-                .register(tab -> originals.forEach(tab::accept));
+                .register(tab -> {
+                    originals.forEach(tab::accept);
+                    rooms.forEach(tab::accept);
+                });
     }
 
     /** Copia las propiedades del original y toma el color de mapa del material de vanilla. */
@@ -153,11 +160,11 @@ public final class ModBlocks {
         return properties(id).mapColor(color).strength(1.0F, 3_600_000.0F).sound(SoundType.BAMBOO_WOOD).noOcclusion();
     }
 
-    private static ResourceKey<Block> blockKey(String id) {
+    static ResourceKey<Block> blockKey(String id) {
         return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Homestead.MOD_ID, id));
     }
 
-    private static Block registerBlock(String id, Block block) {
+    static Block registerBlock(String id, Block block) {
         return Registry.register(BuiltInRegistries.BLOCK, blockKey(id), block);
     }
 

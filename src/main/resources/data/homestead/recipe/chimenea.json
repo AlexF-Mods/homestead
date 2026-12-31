@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"BBB",
+		"BKB",
+		"BBB"
+	],
+	"key": {
+		"B": "minecraft:brick",
+		"K": "minecraft:campfire"
+	},
+	"result": {
+		"id": "homestead:chimenea",
+		"count": 1
+	}
+}

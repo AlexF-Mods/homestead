@@ -1,0 +1,146 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/porcelana",
+		"espejo": "homestead:block/espejo",
+		"porcelana": "homestead:block/porcelana"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				1,
+				9
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						7,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						9,
+						0,
+						16,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						9,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						7
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				1,
+				8
+			],
+			"to": [
+				16,
+				16,
+				9
+			],
+			"faces": {
+				"north": {
+					"texture": "#espejo",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						7,
+						0,
+						8,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						8,
+						0,
+						9,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						8,
+						16,
+						9
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						7,
+						16,
+						8
+					]
+				}
+			}
+		}
+	]
+}

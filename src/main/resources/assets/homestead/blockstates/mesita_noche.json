@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/mesita_noche"
+		},
+		"facing=east": {
+			"model": "homestead:block/mesita_noche",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/mesita_noche",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/mesita_noche",
+			"y": 270
+		}
+	}
+}

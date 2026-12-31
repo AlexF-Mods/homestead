@@ -1,0 +1,170 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/metal_negro",
+		"metal_negro": "homestead:block/metal_negro",
+		"tele_on": "homestead:block/tele_on"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				2.5,
+				13.5
+			],
+			"to": [
+				16,
+				13,
+				14.5
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						3,
+						16,
+						13.5
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						1.5,
+						3,
+						2.5,
+						13.5
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						3,
+						16,
+						13.5
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						13.5,
+						3,
+						14.5,
+						13.5
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						13.5,
+						16,
+						14.5
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						1.5,
+						16,
+						2.5
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				5,
+				5,
+				14.5
+			],
+			"to": [
+				11,
+				10,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						6,
+						11,
+						11
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						0,
+						6,
+						1.5,
+						11
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						6,
+						11,
+						11
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						14.5,
+						6,
+						16.0,
+						11
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						14.5,
+						11,
+						16.0
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						0,
+						11,
+						1.5
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0.5,
+				3,
+				13.4
+			],
+			"to": [
+				15.5,
+				12.5,
+				13.4
+			],
+			"faces": {
+				"north": {
+					"texture": "#tele_on",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				}
+			},
+			"light_emission": 15
+		}
+	]
+}

@@ -1,0 +1,373 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/porcelana",
+		"cromo": "homestead:block/cromo",
+		"porcelana": "homestead:block/porcelana"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				0
+			],
+			"to": [
+				16,
+				1,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				1,
+				0
+			],
+			"to": [
+				16,
+				2,
+				1
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						16,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						14,
+						16,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						1,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						1
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				1,
+				15
+			],
+			"to": [
+				16,
+				2,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						16,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						1,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						14,
+						16,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						15,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						1
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				1,
+				1
+			],
+			"to": [
+				1,
+				2,
+				15
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						14,
+						16,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						1,
+						14,
+						15,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						1,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						1,
+						14,
+						15,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						1,
+						1,
+						15
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						1,
+						1,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				15,
+				1,
+				1
+			],
+			"to": [
+				16,
+				2,
+				15
+			],
+			"faces": {
+				"north": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						14,
+						1,
+						15
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						1,
+						14,
+						15,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						14,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						1,
+						14,
+						15,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						1,
+						16,
+						15
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						15,
+						1,
+						16,
+						15
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				7,
+				1,
+				7
+			],
+			"to": [
+				9,
+				1.1,
+				9
+			],
+			"faces": {
+				"up": {
+					"texture": "#cromo",
+					"uv": [
+						7,
+						7,
+						9,
+						9
+					]
+				}
+			}
+		}
+	]
+}

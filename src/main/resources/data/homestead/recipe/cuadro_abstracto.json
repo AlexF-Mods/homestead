@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"SDS",
+		"SSS"
+	],
+	"key": {
+		"S": "minecraft:stick",
+		"D": "minecraft:red_dye"
+	},
+	"result": {
+		"id": "homestead:cuadro_abstracto",
+		"count": 1
+	}
+}

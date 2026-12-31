@@ -1,0 +1,78 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/espejo",
+		"cromo": "homestead:block/cromo",
+		"espejo": "homestead:block/espejo"
+	},
+	"elements": [
+		{
+			"from": [
+				1,
+				1,
+				15
+			],
+			"to": [
+				15,
+				15,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#espejo",
+					"uv": [
+						1,
+						1,
+						15,
+						15
+					]
+				},
+				"east": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						1,
+						1,
+						15
+					]
+				},
+				"south": {
+					"texture": "#cromo",
+					"uv": [
+						1,
+						1,
+						15,
+						15
+					]
+				},
+				"west": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						1,
+						16,
+						15
+					]
+				},
+				"up": {
+					"texture": "#cromo",
+					"uv": [
+						1,
+						15,
+						15,
+						16
+					]
+				},
+				"down": {
+					"texture": "#cromo",
+					"uv": [
+						1,
+						0,
+						15,
+						1
+					]
+				}
+			}
+		}
+	]
+}

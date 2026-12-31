@@ -6,6 +6,7 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 ## [Unreleased]
 
 ### Added
+- 31 muebles por habitación: baño (bañera, inodoro, lavabo, ducha…), salón, cocina, dormitorio y estudio, luces, y banco y papelera para la calle.
 - Silla, mesa y cómoda en 12 maderas más, y sofá y cortina en los 16 colores. Los muebles guardados en los mundos no cambian.
 - Teñir sofás y cortinas ya hechos.
 - Cama colonial (`cama_colonial`): con cabecero tallado y manta tejida. Los aldeanos también duermen en ella.
@@ -19,6 +20,7 @@ Todos los cambios notables de este mod se documentan aquí. El formato sigue
 - Los tablones y la lana dan ahora el mueble de su madera o color. El sofá vinotinto y la cortina índigo se hacen tiñendo con remolacha y lapislázuli.
 
 ### Fixed
+- En español de España, el logro del televisor dice «Enciende».
 - Las mesas en forma de L, T o cruz no tenían pata en la esquina interior.
 - La lluvia y la nieve atravesaban los muebles en 26.3. Las cortinas las siguen dejando pasar.
 - Los aldeanos y animales ya no intentan atravesar los muebles: los rodean.

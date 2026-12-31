@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/toallero"
+		},
+		"facing=east": {
+			"model": "homestead:block/toallero",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/toallero",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/toallero",
+			"y": 270
+		}
+	}
+}

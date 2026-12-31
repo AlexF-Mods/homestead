@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"IG",
+		"IT"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"G": "minecraft:glass_pane",
+		"T": "minecraft:torch"
+	},
+	"result": {
+		"id": "homestead:aplique",
+		"count": 1
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/banco_parque"
+		},
+		"facing=east": {
+			"model": "homestead:block/banco_parque",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/banco_parque",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/banco_parque",
+			"y": 270
+		}
+	}
+}

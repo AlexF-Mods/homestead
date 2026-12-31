@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"CC",
+		"SS"
+	],
+	"key": {
+		"C": "#minecraft:wool_carpets",
+		"S": "minecraft:string"
+	},
+	"result": {
+		"id": "homestead:alfombra_bano",
+		"count": 1
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"I",
+		"T",
+		"G"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"T": "minecraft:torch",
+		"G": "minecraft:glass_pane"
+	},
+	"result": {
+		"id": "homestead:lampara_techo",
+		"count": 1
+	}
+}

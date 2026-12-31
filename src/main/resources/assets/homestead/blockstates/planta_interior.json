@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/planta_interior"
+		},
+		"facing=east": {
+			"model": "homestead:block/planta_interior",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/planta_interior",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/planta_interior",
+			"y": 270
+		}
+	}
+}

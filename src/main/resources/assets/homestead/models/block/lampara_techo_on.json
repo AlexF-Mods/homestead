@@ -1,0 +1,283 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/metal_negro",
+		"metal_negro": "homestead:block/metal_negro",
+		"pantalla_on": "homestead:block/pantalla_on"
+	},
+	"elements": [
+		{
+			"from": [
+				5,
+				15,
+				5
+			],
+			"to": [
+				11,
+				16,
+				11
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						0,
+						11,
+						1
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						0,
+						11,
+						1
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						0,
+						11,
+						1
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						0,
+						11,
+						1
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						5,
+						11,
+						11
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						5,
+						5,
+						11,
+						11
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				7.5,
+				9,
+				7.5
+			],
+			"to": [
+				8.5,
+				15,
+				8.5
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						1,
+						8.5,
+						7
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						1,
+						8.5,
+						7
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						1,
+						8.5,
+						7
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						1,
+						8.5,
+						7
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						7.5,
+						8.5,
+						8.5
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.5,
+						7.5,
+						8.5,
+						8.5
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				2.75,
+				9,
+				2.75
+			],
+			"to": [
+				13.25,
+				9.5,
+				13.25
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						6.5,
+						13.25,
+						7.0
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						6.5,
+						13.25,
+						7.0
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						6.5,
+						13.25,
+						7.0
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						6.5,
+						13.25,
+						7.0
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						2.75,
+						13.25,
+						13.25
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						2.75,
+						2.75,
+						13.25,
+						13.25
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				3,
+				4,
+				3
+			],
+			"to": [
+				13,
+				9,
+				13
+			],
+			"faces": {
+				"north": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						7,
+						13,
+						12
+					]
+				},
+				"east": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						7,
+						13,
+						12
+					]
+				},
+				"south": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						7,
+						13,
+						12
+					]
+				},
+				"west": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						7,
+						13,
+						12
+					]
+				},
+				"up": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						3,
+						13,
+						13
+					]
+				},
+				"down": {
+					"texture": "#pantalla_on",
+					"uv": [
+						3,
+						3,
+						13,
+						13
+					]
+				}
+			},
+			"light_emission": 15
+		}
+	]
+}

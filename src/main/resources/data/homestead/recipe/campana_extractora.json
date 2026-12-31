@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" I ",
+		" I ",
+		"IRI"
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"R": "minecraft:redstone"
+	},
+	"result": {
+		"id": "homestead:campana_extractora",
+		"count": 1
+	}
+}

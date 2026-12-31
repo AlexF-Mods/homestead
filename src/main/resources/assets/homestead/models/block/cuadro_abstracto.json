@@ -1,0 +1,78 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/nogal",
+		"cuadro_abstracto": "homestead:block/cuadro_abstracto",
+		"nogal": "homestead:block/nogal"
+	},
+	"elements": [
+		{
+			"from": [
+				1,
+				1,
+				15
+			],
+			"to": [
+				15,
+				15,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#cuadro_abstracto",
+					"uv": [
+						1,
+						1,
+						15,
+						15
+					]
+				},
+				"east": {
+					"texture": "#nogal",
+					"uv": [
+						0,
+						1,
+						1,
+						15
+					]
+				},
+				"south": {
+					"texture": "#nogal",
+					"uv": [
+						1,
+						1,
+						15,
+						15
+					]
+				},
+				"west": {
+					"texture": "#nogal",
+					"uv": [
+						15,
+						1,
+						16,
+						15
+					]
+				},
+				"up": {
+					"texture": "#nogal",
+					"uv": [
+						1,
+						15,
+						15,
+						16
+					]
+				},
+				"down": {
+					"texture": "#nogal",
+					"uv": [
+						1,
+						0,
+						15,
+						1
+					]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"N N",
+		"NCN",
+		"NNN"
+	],
+	"key": {
+		"N": "minecraft:iron_nugget",
+		"C": "minecraft:chest"
+	},
+	"result": {
+		"id": "homestead:papelera",
+		"count": 1
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/escritorio"
+		},
+		"facing=east": {
+			"model": "homestead:block/escritorio",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/escritorio",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/escritorio",
+			"y": 270
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" I ",
+		"WWW",
+		" W "
+	],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"W": "minecraft:white_concrete"
+	},
+	"result": {
+		"id": "homestead:lavabo",
+		"count": 1
+	}
+}

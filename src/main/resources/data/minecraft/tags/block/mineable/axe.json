@@ -77,6 +77,19 @@
 		"homestead:mecedora",
 		"homestead:armario",
 		"homestead:televisor",
-		"homestead:cama_colonial"
+		"homestead:cama_colonial",
+		"homestead:armario_bano",
+		"homestead:mesa_centro",
+		"homestead:estanteria",
+		"homestead:mueble_tv",
+		"homestead:cuadro_paisaje",
+		"homestead:cuadro_abstracto",
+		"homestead:encimera",
+		"homestead:fregadero",
+		"homestead:armario_cocina",
+		"homestead:taburete",
+		"homestead:mesita_noche",
+		"homestead:escritorio",
+		"homestead:banco_parque"
 	]
 }

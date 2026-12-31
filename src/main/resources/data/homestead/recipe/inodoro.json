@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"W  ",
+		"WIW",
+		" W "
+	],
+	"key": {
+		"W": "minecraft:white_concrete",
+		"I": "minecraft:iron_ingot"
+	},
+	"result": {
+		"id": "homestead:inodoro",
+		"count": 1
+	}
+}

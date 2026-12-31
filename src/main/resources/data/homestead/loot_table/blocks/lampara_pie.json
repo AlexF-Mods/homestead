@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "homestead:blocks/lampara_pie",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "homestead:lampara_pie",
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "homestead:lampara_pie",
+						"state": {
+							"half": "lower"
+						}
+					}
+				}
+			]
+		}
+	]
+}

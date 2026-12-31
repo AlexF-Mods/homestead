@@ -1,6 +1,7 @@
 package io.github.alexf6.homestead.block.entity;
 
 import io.github.alexf6.homestead.ModBlockEntities;
+import io.github.alexf6.homestead.block.DrawerBlock;
 import io.github.alexf6.homestead.block.TallCabinetBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
@@ -16,7 +17,7 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 
 /**
- * Inventario de la cómoda: tres filas de nueve casillas (el tamaño es fijo, no hay nada que acotar).
+ * Inventario de la cómoda y de los demás muebles que guardan: tres filas de nueve casillas (el tamaño es fijo, no hay nada que acotar).
  * Usa la pantalla del baúl de vanilla, así que no necesita código de cliente. Al romperse suelta su
  * contenido {@code BlockEntity.preRemoveSideEffects}, que ya lo hace para cualquier contenedor.
  */
@@ -36,8 +37,8 @@ public class DrawerBlockEntity extends BaseContainerBlockEntity {
 
     @Override
     protected Component getDefaultName() {
-        return getBlockState().getBlock() instanceof TallCabinetBlock cabinet
-                ? cabinet.getName() : Component.translatable("container.homestead.drawer");
+        return getBlockState().getBlock() instanceof DrawerBlock
+                ? Component.translatable("container.homestead.drawer") : getBlockState().getBlock().getName();
     }
 
     @Override

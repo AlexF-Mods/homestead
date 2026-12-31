@@ -1,0 +1,78 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/porcelana",
+		"frente_blanco": "homestead:block/frente_blanco",
+		"porcelana": "homestead:block/porcelana"
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				1,
+				8
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#frente_blanco",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"east": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						8,
+						15
+					]
+				},
+				"south": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						15
+					]
+				},
+				"west": {
+					"texture": "#porcelana",
+					"uv": [
+						8,
+						0,
+						16,
+						15
+					]
+				},
+				"up": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						8,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#porcelana",
+					"uv": [
+						0,
+						0,
+						16,
+						8
+					]
+				}
+			}
+		}
+	]
+}

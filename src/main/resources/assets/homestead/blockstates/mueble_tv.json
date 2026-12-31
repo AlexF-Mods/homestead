@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/mueble_tv"
+		},
+		"facing=east": {
+			"model": "homestead:block/mueble_tv",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/mueble_tv",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/mueble_tv",
+			"y": 270
+		}
+	}
+}

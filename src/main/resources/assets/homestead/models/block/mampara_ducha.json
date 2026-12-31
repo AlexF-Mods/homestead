@@ -1,0 +1,217 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/vidrio",
+		"cromo": "homestead:block/cromo",
+		"vidrio": {
+			"force_translucent": true,
+			"sprite": "homestead:block/vidrio"
+		}
+	},
+	"elements": [
+		{
+			"from": [
+				0,
+				0,
+				14.5
+			],
+			"to": [
+				16,
+				16,
+				15.5
+			],
+			"faces": {
+				"north": {
+					"texture": "#vidrio",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"east": {
+					"texture": "#vidrio",
+					"uv": [
+						0.5,
+						0,
+						1.5,
+						16
+					]
+				},
+				"south": {
+					"texture": "#vidrio",
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					]
+				},
+				"west": {
+					"texture": "#vidrio",
+					"uv": [
+						14.5,
+						0,
+						15.5,
+						16
+					]
+				},
+				"up": {
+					"texture": "#vidrio",
+					"uv": [
+						0,
+						14.5,
+						16,
+						15.5
+					]
+				},
+				"down": {
+					"texture": "#vidrio",
+					"uv": [
+						0,
+						0.5,
+						16,
+						1.5
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				0,
+				14
+			],
+			"to": [
+				1,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						0,
+						16,
+						16
+					]
+				},
+				"east": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						0,
+						2,
+						16
+					]
+				},
+				"south": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						0,
+						1,
+						16
+					]
+				},
+				"west": {
+					"texture": "#cromo",
+					"uv": [
+						14,
+						0,
+						16,
+						16
+					]
+				},
+				"up": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						14,
+						1,
+						16
+					]
+				},
+				"down": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						0,
+						1,
+						2
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				15,
+				0,
+				14
+			],
+			"to": [
+				16,
+				16,
+				16
+			],
+			"faces": {
+				"north": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						0,
+						1,
+						16
+					]
+				},
+				"east": {
+					"texture": "#cromo",
+					"uv": [
+						0,
+						0,
+						2,
+						16
+					]
+				},
+				"south": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						0,
+						16,
+						16
+					]
+				},
+				"west": {
+					"texture": "#cromo",
+					"uv": [
+						14,
+						0,
+						16,
+						16
+					]
+				},
+				"up": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						14,
+						16,
+						16
+					]
+				},
+				"down": {
+					"texture": "#cromo",
+					"uv": [
+						15,
+						0,
+						16,
+						2
+					]
+				}
+			}
+		}
+	]
+}

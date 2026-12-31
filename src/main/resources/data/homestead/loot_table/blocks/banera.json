@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:block",
+	"random_sequence": "homestead:blocks/banera",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "homestead:banera",
+					"condition": {
+						"type": "minecraft:match_block",
+						"blocks": "homestead:banera",
+						"state": {
+							"part": "head"
+						}
+					}
+				}
+			]
+		}
+	]
+}

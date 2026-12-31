@@ -1,0 +1,145 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/metal_negro",
+		"metal_negro": "homestead:block/metal_negro"
+	},
+	"elements": [
+		{
+			"from": [
+				4,
+				0,
+				4
+			],
+			"to": [
+				12,
+				1,
+				12
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						15,
+						12,
+						16
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						15,
+						12,
+						16
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						15,
+						12,
+						16
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						15,
+						12,
+						16
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						4,
+						4,
+						12,
+						12
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				7.25,
+				1,
+				7.25
+			],
+			"to": [
+				8.75,
+				16,
+				8.75
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						0,
+						8.75,
+						15
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						0,
+						8.75,
+						15
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						0,
+						8.75,
+						15
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						0,
+						8.75,
+						15
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						7.25,
+						8.75,
+						8.75
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						7.25,
+						8.75,
+						8.75
+					]
+				}
+			}
+		}
+	]
+}

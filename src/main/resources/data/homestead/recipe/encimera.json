@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"PCP"
+	],
+	"key": {
+		"S": "minecraft:smooth_stone",
+		"P": "#minecraft:planks",
+		"C": "minecraft:chest"
+	},
+	"result": {
+		"id": "homestead:encimera",
+		"count": 1
+	}
+}

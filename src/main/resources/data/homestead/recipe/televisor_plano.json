@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"NNN",
+		"GRG",
+		"NNN"
+	],
+	"key": {
+		"N": "minecraft:iron_nugget",
+		"G": "minecraft:glass_pane",
+		"R": "minecraft:redstone"
+	},
+	"result": {
+		"id": "homestead:televisor_plano",
+		"count": 1
+	}
+}

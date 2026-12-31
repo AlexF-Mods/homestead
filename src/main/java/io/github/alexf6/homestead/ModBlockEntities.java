@@ -24,6 +24,7 @@ public final class ModBlockEntities {
     private static Set<Block> drawers() {
         Set<Block> drawers = new HashSet<>(ModBlocks.DRAWER_VARIANTS);
         drawers.addAll(List.of(ModBlocks.DRAWER, ModBlocks.ARMARIO, ModBlocks.NEVERA));
+        drawers.addAll(RoomBlocks.CABINETS);
         return drawers;
     }
 

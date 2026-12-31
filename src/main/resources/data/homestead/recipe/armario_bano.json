@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PWP",
+		"PCP"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"W": "minecraft:white_concrete",
+		"C": "minecraft:chest"
+	},
+	"result": {
+		"id": "homestead:armario_bano",
+		"count": 1
+	}
+}

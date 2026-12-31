@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"V",
+		"M"
+	],
+	"key": {
+		"V": "#minecraft:saplings",
+		"M": "minecraft:flower_pot"
+	},
+	"result": {
+		"id": "homestead:planta_interior",
+		"count": 1
+	}
+}

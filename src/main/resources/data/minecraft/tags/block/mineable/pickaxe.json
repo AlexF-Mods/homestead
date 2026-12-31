@@ -2,6 +2,23 @@
 	"replace": false,
 	"values": [
 		"homestead:nevera",
-		"homestead:lampara"
+		"homestead:lampara",
+		"homestead:banera",
+		"homestead:inodoro",
+		"homestead:lavabo",
+		"homestead:ducha",
+		"homestead:plato_ducha",
+		"homestead:mampara_ducha",
+		"homestead:espejo",
+		"homestead:toallero",
+		"homestead:televisor_plano",
+		"homestead:lampara_pie",
+		"homestead:planta_interior",
+		"homestead:chimenea",
+		"homestead:cocina",
+		"homestead:campana_extractora",
+		"homestead:lampara_techo",
+		"homestead:aplique",
+		"homestead:papelera"
 	]
 }

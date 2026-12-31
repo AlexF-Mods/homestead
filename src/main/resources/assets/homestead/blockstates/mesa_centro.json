@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/mesa_centro"
+		},
+		"facing=east": {
+			"model": "homestead:block/mesa_centro",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/mesa_centro",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/mesa_centro",
+			"y": 270
+		}
+	}
+}

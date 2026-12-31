@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"PPP",
+		"PCP"
+	],
+	"key": {
+		"P": "#minecraft:planks",
+		"C": "minecraft:chest"
+	},
+	"result": {
+		"id": "homestead:mesita_noche",
+		"count": 1
+	}
+}

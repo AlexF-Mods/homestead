@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"NWN"
+	],
+	"key": {
+		"N": "minecraft:iron_nugget",
+		"W": "minecraft:white_concrete"
+	},
+	"result": {
+		"id": "homestead:plato_ducha",
+		"count": 1
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/encimera"
+		},
+		"facing=east": {
+			"model": "homestead:block/encimera",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/encimera",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/encimera",
+			"y": 270
+		}
+	}
+}

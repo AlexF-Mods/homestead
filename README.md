@@ -1,6 +1,6 @@
 # Homestead
 
-Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: 84 muebles entre sillas, mesas conectables, sofás modulares, cómodas, cortinas, mecedora, cama colonial, armario, nevera, televisor, lámpara, hamaca y mesa de carpintería.
+Mod de Fabric (Minecraft 26.3, Java 25) de mobiliario y decoración: 115 muebles entre sillas, mesas conectables, sofás modulares, cómodas, cortinas, mecedora, cama colonial, armario, nevera, televisor, lámpara, hamaca y mesa de carpintería, y piezas para el baño, el salón, la cocina, el dormitorio y la calle.
 
 ## Maderas y colores
 
@@ -26,6 +26,27 @@ La cama funciona como la de vanilla: guarda el punto de reaparición, los aldean
 
 El armario y la nevera se abren desde cualquiera de sus mitades y sueltan su contenido al romperlos. Las texturas y modelos salen de `python3 tools/build_furniture.py`.
 
+## Muebles por habitación
+
+Son 31 piezas, todas con receta. Se colocan mirando hacia ti, salvo la bañera, que se extiende hacia delante.
+
+| Habitación | Piezas |
+|---|---|
+| Baño | `banera`, `inodoro`, `lavabo`, `ducha`, `plato_ducha`, `mampara_ducha`, `espejo`, `toallero`, `alfombra_bano`, `armario_bano` |
+| Salón | `mesa_centro`, `estanteria`, `mueble_tv`, `televisor_plano`, `lampara_pie`, `cuadro_paisaje`, `cuadro_abstracto`, `planta_interior`, `chimenea` |
+| Cocina | `encimera`, `fregadero`, `cocina`, `campana_extractora`, `armario_cocina`, `taburete` |
+| Dormitorio y estudio | `mesita_noche`, `escritorio` |
+| Luces | `lampara_techo`, `aplique` |
+| Calle y parque | `banco_parque`, `papelera` |
+
+- **Bañera**: un clic la llena, otro te mete en ella, y agachado se vacía.
+- **Inodoro, taburete y banco**: un clic para sentarse. Agachado, el inodoro tira de la cadena.
+- **Lavabo, fregadero y ducha**: un clic abre o cierra el grifo. Con un cubo o un frasco vacío, lo llena. La ducha abierta apaga a quien esté ardiendo.
+- **Guardan objetos**: armarios de baño y de cocina, estantería, mueble de TV, encimera, mesita, escritorio y papelera. La papelera no borra lo que se tira.
+- **Cocina**: funciona como el ahumador, con las mismas recetas y combustible.
+- **Se encienden con un clic**: lámparas, aplique, televisor, campana y chimenea. La chimenea es decorativa y no quema.
+- El espejo no refleja.
+
 ## Estructura
 
 | Paquete | Contenido |
@@ -33,7 +54,7 @@ El armario y la nevera se abren desde cualquiera de sus mitades y sueltan su con
 | `core/` | Lógica pura sin `net.minecraft`, con pruebas JUnit: `SeatValidator`, `SofaShapeCalculator`, `TableConnectionCalculator` |
 | `mixin/` | `PoiTypesInvoker`: permite añadir camas a las que buscan los aldeanos |
 | raíz | `Homestead` (entrypoint), `VillagerBeds` (la cama como casa de aldeano) y los registros `ModEntities`, `ModBlocks`, `ModBlockEntities` y `ModMenus` |
-| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería; `RockingChairBlock`: mecedora; `ColonialBedBlock`: cama colonial; `TallCabinetBlock`: armario y nevera; `SwitchableBlock`: lámpara y televisor |
+| `block/` | `ChairBlock`: silla orientable que sienta al usarla (clic derecho con la mano vacía); `TableBlock`: mesa que se conecta con sus vecinas; `SofaBlock`: sofá modular que sienta; `DrawerBlock`: cómoda con inventario; `CurtainBlock`: cortina que se abre y se cierra; `CarpentryTableBlock`: abre el menú de carpintería; `RockingChairBlock`: mecedora; `ColonialBedBlock`: cama colonial; `TallCabinetBlock`: armario y nevera; `SwitchableBlock`: lámpara y televisor; `DecorBlock` y sus variantes (`SeatBlock`, `ToiletBlock`, `TapBlock`, `ShowerBlock`, `CabinetBlock`…): muebles por habitación, registrados en `RoomBlocks` y con recursos de `tools/build_rooms.py`; `BathtubBlock`: bañera |
 | `block/entity/` | `DrawerBlockEntity`: inventario de la cómoda, el armario y la nevera |
 | `menu/` | `CarpentryMenu`: menú de la mesa de carpintería |
 | `entity/` | `SeatEntity`: asiento invisible, no persistente |

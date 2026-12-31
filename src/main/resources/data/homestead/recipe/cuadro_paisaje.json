@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SSS",
+		"SDS",
+		"SSS"
+	],
+	"key": {
+		"S": "minecraft:stick",
+		"D": "minecraft:green_dye"
+	},
+	"result": {
+		"id": "homestead:cuadro_paisaje",
+		"count": 1
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "homestead:block/alfombra_bano"
+		},
+		"facing=east": {
+			"model": "homestead:block/alfombra_bano",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "homestead:block/alfombra_bano",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "homestead:block/alfombra_bano",
+			"y": 270
+		}
+	}
+}

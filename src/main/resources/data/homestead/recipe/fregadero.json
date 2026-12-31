@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"SIS",
+		"PIP"
+	],
+	"key": {
+		"S": "minecraft:smooth_stone",
+		"I": "minecraft:iron_ingot",
+		"P": "#minecraft:planks"
+	},
+	"result": {
+		"id": "homestead:fregadero",
+		"count": 1
+	}
+}

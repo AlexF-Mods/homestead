@@ -1,0 +1,146 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"particle": "homestead:block/metal_negro",
+		"metal_negro": "homestead:block/metal_negro",
+		"pantalla_off": "homestead:block/pantalla_off"
+	},
+	"elements": [
+		{
+			"from": [
+				7.25,
+				0,
+				7.25
+			],
+			"to": [
+				8.75,
+				6,
+				8.75
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						10,
+						8.75,
+						16
+					]
+				},
+				"east": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						10,
+						8.75,
+						16
+					]
+				},
+				"south": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						10,
+						8.75,
+						16
+					]
+				},
+				"west": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						10,
+						8.75,
+						16
+					]
+				},
+				"up": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						7.25,
+						8.75,
+						8.75
+					]
+				},
+				"down": {
+					"texture": "#metal_negro",
+					"uv": [
+						7.25,
+						7.25,
+						8.75,
+						8.75
+					]
+				}
+			}
+		},
+		{
+			"from": [
+				3,
+				5,
+				3
+			],
+			"to": [
+				13,
+				14,
+				13
+			],
+			"faces": {
+				"north": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						2,
+						13,
+						11
+					]
+				},
+				"east": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						2,
+						13,
+						11
+					]
+				},
+				"south": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						2,
+						13,
+						11
+					]
+				},
+				"west": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						2,
+						13,
+						11
+					]
+				},
+				"up": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						3,
+						13,
+						13
+					]
+				},
+				"down": {
+					"texture": "#pantalla_off",
+					"uv": [
+						3,
+						3,
+						13,
+						13
+					]
+				}
+			}
+		}
+	]
+}
